@@ -1,0 +1,3072 @@
+{
+ "summary": {
+  "toolkits": 1841,
+  "user_oauth": 315,
+  "user_oauth_managed": 133,
+  "backlog": 182,
+  "backlog_no_fallback": 108,
+  "managed_added_since_3nov": [
+   "metaads",
+   "microsoft_365",
+   "microsoft_power_bi",
+   "microsoft_powerpoint",
+   "microsoft_todo",
+   "microsoft_word",
+   "resend"
+  ],
+  "managed_removed_since_3nov": [
+   "strava"
+  ],
+  "old_retrieved": "2026-11-03",
+  "new_user_oauth_since_3nov": [
+   "affinity",
+   "anaplan",
+   "azure_blob_storage",
+   "azure_devops",
+   "bigcommerce",
+   "carta",
+   "lark",
+   "meister_task",
+   "microsoft_365",
+   "microsoft_copilot",
+   "microsoft_defender",
+   "microsoft_fabric",
+   "microsoft_intune",
+   "microsoft_planner",
+   "microsoft_purview",
+   "microsoft_viva_engage",
+   "printful",
+   "procore_company_admin",
+   "procore_core",
+   "procore_field_operations",
+   "procore_financials",
+   "procore_preconstruction",
+   "procore_project_documents",
+   "procore_quality_safety",
+   "procore_resource_management",
+   "product_hunt",
+   "rippling",
+   "roblox",
+   "savvycal",
+   "tipalti",
+   "unsplash",
+   "workday_adaptive_planning",
+   "zelt",
+   "zoho_analytics",
+   "zoho_bookings",
+   "zoho_cliq",
+   "zoho_creator",
+   "zoho_forms",
+   "zoho_sheet"
+  ]
+ },
+ "rows": [
+  {
+   "slug": "google_business_profile",
+   "name": "Google Business Profile",
+   "category": "marketing",
+   "tools": 56,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 58,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-business-profile-also-called-google-my-business",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-business-profile",
+     44
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-business-profile-83dfceb4-164e-47aa-a39b-323118d2641b",
+     2
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-business-profile-e5be76d4-e1e7-48e3-a88c-825b2c7e7f25",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-business-profile-e16b0de4-5612-45cc-a377-db79e6f91574",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-business-profile-3b43c021-9eb4-4184-b112-8aa8e92369fa",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-business-profile-f823dac1-02ec-4813-8da1-9251efe187d1",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 117.9
+  },
+  {
+   "slug": "linkedin_ads",
+   "name": "Linkedin Ads",
+   "category": "marketing",
+   "tools": 28,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 37,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/linkedin-ads",
+     36
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 74.9
+  },
+  {
+   "slug": "buffer",
+   "name": "Buffer",
+   "category": "social media accounts",
+   "tools": 11,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 26,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/buffer",
+     23
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/buffer-166bb826-0024-4f18-a800-e70f0bd3155e",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 52.4
+  },
+  {
+   "slug": "threads",
+   "name": "Threads",
+   "category": "social media accounts",
+   "tools": 24,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 24,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/threads-meta",
+     18
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/threads-api",
+     2
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/threads",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 48.8
+  },
+  {
+   "slug": "lark",
+   "name": "Lark",
+   "category": "productivity",
+   "tools": 451,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 18,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/lark",
+     11
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/lark-4905d03f-cb96-4424-9de3-678710216d71",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/lark-f1018a1c-88b8-46df-8660-6a8c396a3513",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/lark-3cc7abb3-df39-4353-b4d9-95afc66b5b49",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 46.0
+  },
+  {
+   "slug": "neo4j",
+   "name": "Neo4J",
+   "category": "developer tools",
+   "tools": 21,
+   "triggers": 0,
+   "other_auth": [
+    "BASIC",
+    "API_KEY",
+    "S2S_OAUTH2"
+   ],
+   "demand": 21,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/neo4j",
+     20
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 39.7
+  },
+  {
+   "slug": "azure_devops",
+   "name": "Azure DevOps",
+   "category": "developer tools",
+   "tools": 795,
+   "triggers": 0,
+   "other_auth": [
+    "BASIC"
+   ],
+   "demand": 16,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/azure-devops-self-hosted",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/azure-devops",
+     13
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 39.0
+  },
+  {
+   "slug": "google_merchant",
+   "name": "Google Merchant Center",
+   "category": "ecommerce",
+   "tools": 123,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 16,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-merchant-center",
+     13
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-merchant-center-aefd95b5-9b70-4233-8114-001040ac75ee",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 36.1
+  },
+  {
+   "slug": "rippling",
+   "name": "Rippling",
+   "category": "human resources",
+   "tools": 275,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 12,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/rippling",
+     11
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 30.2
+  },
+  {
+   "slug": "shopify",
+   "name": "Shopify",
+   "category": "ecommerce",
+   "tools": 478,
+   "triggers": 45,
+   "other_auth": [
+    "S2S_OAUTH2"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 29.5
+  },
+  {
+   "slug": "roblox",
+   "name": "Roblox",
+   "category": "gaming",
+   "tools": 347,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 9,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/roblox",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/roblox-bc3c2337-4fe9-414c-b146-9ec11193f570",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/roblox-03da636c-b34f-413c-a3b9-be3a0d56f9a9",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/roblox-e6088b65-eb14-478e-a934-082e11953722",
+     2
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 25.0
+  },
+  {
+   "slug": "zoho_projects",
+   "name": "Zoho Projects",
+   "category": "project management",
+   "tools": 542,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 7,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/zoho-projects",
+     6
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 24.0
+  },
+  {
+   "slug": "tiktok",
+   "name": "Tiktok",
+   "category": "social media accounts",
+   "tools": 9,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 11,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/tiktok",
+     2
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/tiktok-8eb005a8-90dd-4b14-8ede-9e796858e9e5",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/tiktok-1c87b67a-3e42-4619-9676-87bc5f3e9b42",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/tiktok-0b688a59-5945-4439-b6cf-fbd3dfa57021",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/tiktok-8f6d9a0d-6d50-4b2a-bb17-0fc55edf9aea",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 22.3
+  },
+  {
+   "slug": "infisical",
+   "name": "Infisical",
+   "category": "security & identity tools",
+   "tools": 905,
+   "triggers": 0,
+   "other_auth": [
+    "BEARER_TOKEN"
+   ],
+   "demand": 7,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/please-add-infisical",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/infisical",
+     2
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/infisical-d33af17f-c93a-499a-bedf-43fdfd9ed869",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 21.0
+  },
+  {
+   "slug": "docusign",
+   "name": "DocuSign",
+   "category": "signatures",
+   "tools": 338,
+   "triggers": 20,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 20.0
+  },
+  {
+   "slug": "polar",
+   "name": "Polar",
+   "category": "payment processing",
+   "tools": 134,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 8,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/polar",
+     5
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/polar-9cdd0099-454f-4805-867f-3b21f363447c",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 17.5
+  },
+  {
+   "slug": "zoho_work_drive",
+   "name": "Zoho WorkDrive",
+   "category": "file management & storage",
+   "tools": 220,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 5,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/zoho-workdrive",
+     2
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/zoho-workdrive-a3ce7b2c-ee80-4611-bbcd-06b6a8cf91af",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 17.3
+  },
+  {
+   "slug": "jobber",
+   "name": "Jobber",
+   "category": "crm",
+   "tools": 36,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 8,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/jobber",
+     3
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/jobber-3fe0b5be-ce90-44db-9610-55049c20f69a",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/jobber-c317f702-4c2b-49b8-bbf3-b49745f7d312",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 17.2
+  },
+  {
+   "slug": "bigcommerce",
+   "name": "BigCommerce",
+   "category": "ecommerce",
+   "tools": 532,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 5,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/bigcommerce",
+     4
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 17.0
+  },
+  {
+   "slug": "clickfunnels",
+   "name": "ClickFunnels 2.0",
+   "category": "marketing automation",
+   "tools": 476,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 5,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/click-funnels-2-0",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/clickfunnels",
+     2
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 17.0
+  },
+  {
+   "slug": "freee",
+   "name": "freee",
+   "category": "accounting",
+   "tools": 267,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 4,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/freee",
+     3
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 16.9
+  },
+  {
+   "slug": "googlecontacts",
+   "name": "Googlecontacts",
+   "category": "productivity",
+   "tools": 25,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 8,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-contacts",
+     7
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 16.8
+  },
+  {
+   "slug": "snapchat",
+   "name": "Snapchat",
+   "category": "marketing",
+   "tools": 144,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 6,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/snapchat",
+     5
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 16.8
+  },
+  {
+   "slug": "workday",
+   "name": "Workday",
+   "category": "human resources",
+   "tools": 588,
+   "triggers": 13,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 16.5
+  },
+  {
+   "slug": "canvas",
+   "name": "Canvas",
+   "category": "online courses",
+   "tools": 574,
+   "triggers": 6,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 3,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/canvas",
+     2
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 16.0
+  },
+  {
+   "slug": "zoho_cliq",
+   "name": "Zoho Cliq",
+   "category": "communication",
+   "tools": 162,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 5,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/zoho-cliq",
+     4
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 15.4
+  },
+  {
+   "slug": "railway",
+   "name": "Railway",
+   "category": "developer tools",
+   "tools": 372,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 4,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/railway-eb0a97dc-e197-4499-898b-c65576b27f9d",
+     3
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 15.0
+  },
+  {
+   "slug": "deel",
+   "name": "Deel",
+   "category": "hr talent & recruitment",
+   "tools": 436,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/deel",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 14.0
+  },
+  {
+   "slug": "sign_now",
+   "name": "SignNow",
+   "category": "signatures",
+   "tools": 333,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/signnow",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 14.0
+  },
+  {
+   "slug": "launch_darkly",
+   "name": "LaunchDarkly",
+   "category": "developer tools",
+   "tools": 248,
+   "triggers": 16,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 13.3
+  },
+  {
+   "slug": "google_adsense",
+   "name": "Google AdSense",
+   "category": "ads & conversion",
+   "tools": 33,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 6,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-adsense",
+     3
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-adsense-4e333734-9a52-410c-95d9-db464f14fcbc",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 13.1
+  },
+  {
+   "slug": "razorpay",
+   "name": "Razorpay",
+   "category": "payment processing",
+   "tools": 42,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 7,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/razorpay",
+     6
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 12.4
+  },
+  {
+   "slug": "deputy",
+   "name": "Deputy",
+   "category": "human resources",
+   "tools": 247,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/deputy",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 12.2
+  },
+  {
+   "slug": "planetscale",
+   "name": "PlanetScale",
+   "category": "databases",
+   "tools": 245,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/planetscale",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 12.2
+  },
+  {
+   "slug": "wix",
+   "name": "Wix",
+   "category": "website builders",
+   "tools": 147,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 5,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/wix",
+     2
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/wix-b091fc7c-4aa7-4889-98cb-4226058503b1",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 11.9
+  },
+  {
+   "slug": "zoho_campaigns",
+   "name": "Zoho Campaigns",
+   "category": "marketing automation",
+   "tools": 39,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 5,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/zoho-campaigns",
+     4
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 11.3
+  },
+  {
+   "slug": "bexio",
+   "name": "bexio",
+   "category": "accounting",
+   "tools": 309,
+   "triggers": 0,
+   "other_auth": [
+    "BEARER_TOKEN"
+   ],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/bexio",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 11.0
+  },
+  {
+   "slug": "vercel",
+   "name": "Vercel",
+   "category": "developer tools",
+   "tools": 414,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/vercel",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 11.0
+  },
+  {
+   "slug": "gusto",
+   "name": "Gusto",
+   "category": "human resources",
+   "tools": 192,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/gusto",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 10.4
+  },
+  {
+   "slug": "google_data_studio",
+   "name": "Google Data Studio",
+   "category": "business intelligence",
+   "tools": 5,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 5,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-data-studio",
+     4
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 10.2
+  },
+  {
+   "slug": "lightspeed",
+   "name": "Lightspeed Retail X-Series",
+   "category": "commerce",
+   "tools": 7,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 5,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/lightspeed",
+     2
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/lightspeed-cdd2fc83-2dfa-486d-b9c6-646613f05783",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 10.2
+  },
+  {
+   "slug": "blackboard",
+   "name": "Blackboard",
+   "category": "education",
+   "tools": 314,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 10.0
+  },
+  {
+   "slug": "coupa",
+   "name": "Coupa",
+   "category": "accounting",
+   "tools": 384,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 10.0
+  },
+  {
+   "slug": "egnyte",
+   "name": "Egnyte",
+   "category": "file management & storage",
+   "tools": 60,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 4,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/egnyte",
+     3
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 10.0
+  },
+  {
+   "slug": "procore_core",
+   "name": "Procore Core",
+   "category": "project management",
+   "tools": 444,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 10.0
+  },
+  {
+   "slug": "procore_field_operations",
+   "name": "Procore Field Operations",
+   "category": "project management",
+   "tools": 399,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 10.0
+  },
+  {
+   "slug": "procore_financials",
+   "name": "Procore Financials",
+   "category": "accounting",
+   "tools": 528,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 10.0
+  },
+  {
+   "slug": "procore_project_documents",
+   "name": "Procore Project Documents",
+   "category": "project management",
+   "tools": 500,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 10.0
+  },
+  {
+   "slug": "procore_quality_safety",
+   "name": "Procore Quality & Safety",
+   "category": "project management",
+   "tools": 595,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 10.0
+  },
+  {
+   "slug": "procore_resource_management",
+   "name": "Procore Resource Management",
+   "category": "project management",
+   "tools": 406,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 10.0
+  },
+  {
+   "slug": "salesforce_data_360",
+   "name": "Salesforce Data 360",
+   "category": "business intelligence",
+   "tools": 424,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 10.0
+  },
+  {
+   "slug": "microsoft_planner",
+   "name": "Microsoft Planner",
+   "category": "project management",
+   "tools": 46,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 4,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/microsoft-planner",
+     3
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 9.5
+  },
+  {
+   "slug": "railway_mcp",
+   "name": "Railway MCP",
+   "category": "developer tools",
+   "tools": 46,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 4,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/railway-eb0a97dc-e197-4499-898b-c65576b27f9d",
+     3
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 9.5
+  },
+  {
+   "slug": "teamleader",
+   "name": "Teamleader Focus",
+   "category": "crm",
+   "tools": 278,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 9.3
+  },
+  {
+   "slug": "zoho_people",
+   "name": "Zoho People",
+   "category": "human resources",
+   "tools": 160,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/zoho-people",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 9.3
+  },
+  {
+   "slug": "front",
+   "name": "Front",
+   "category": "customer support",
+   "tools": 180,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 3,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/front",
+     2
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 9.0
+  },
+  {
+   "slug": "podio",
+   "name": "Podio",
+   "category": "project management",
+   "tools": 143,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/podio",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 8.8
+  },
+  {
+   "slug": "pipedrive",
+   "name": "Pipedrive",
+   "category": "crm",
+   "tools": 407,
+   "triggers": 3,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 8.5
+  },
+  {
+   "slug": "spotify",
+   "name": "Spotify",
+   "category": "news & lifestyle",
+   "tools": 88,
+   "triggers": 3,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/spotify",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 8.4
+  },
+  {
+   "slug": "help_scout",
+   "name": "Help Scout",
+   "category": "customer support",
+   "tools": 129,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/helpscout",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 8.3
+  },
+  {
+   "slug": "zoho_recruit",
+   "name": "Zoho Recruit",
+   "category": "hr talent & recruitment",
+   "tools": 62,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 3,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/zoho-recruit",
+     2
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 8.1
+  },
+  {
+   "slug": "vimeo",
+   "name": "Vimeo",
+   "category": "video & audio",
+   "tools": 50,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 3,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/vimeo",
+     2
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 7.7
+  },
+  {
+   "slug": "xero",
+   "name": "Xero",
+   "category": "accounting",
+   "tools": 109,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/xero",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 7.6
+  },
+  {
+   "slug": "constant_contact",
+   "name": "Constant Contact",
+   "category": "marketing",
+   "tools": 95,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/constant-contact",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 7.2
+  },
+  {
+   "slug": "smartsheet",
+   "name": "Smartsheet",
+   "category": "project management",
+   "tools": 185,
+   "triggers": 0,
+   "other_auth": [
+    "BEARER_TOKEN"
+   ],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/smartsheet",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 7.2
+  },
+  {
+   "slug": "databricks",
+   "name": "Databricks",
+   "category": "developer tools",
+   "tools": 427,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 7.0
+  },
+  {
+   "slug": "highlevel_location",
+   "name": "HighLevel Location",
+   "category": "crm",
+   "tools": 555,
+   "triggers": 0,
+   "other_auth": [
+    "BEARER_TOKEN"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 7.0
+  },
+  {
+   "slug": "linode",
+   "name": "Linode",
+   "category": "it operations",
+   "tools": 418,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 7.0
+  },
+  {
+   "slug": "microsoft_fabric",
+   "name": "Microsoft Fabric",
+   "category": "business intelligence",
+   "tools": 834,
+   "triggers": 0,
+   "other_auth": [
+    "S2S_OAUTH2"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 7.0
+  },
+  {
+   "slug": "halopsa",
+   "name": "HaloPSA",
+   "category": "customer support",
+   "tools": 85,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/halopsa",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 6.8
+  },
+  {
+   "slug": "zoho_analytics",
+   "name": "Zoho Analytics",
+   "category": "analytics",
+   "tools": 198,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 6.6
+  },
+  {
+   "slug": "freshsales",
+   "name": "Freshsales",
+   "category": "crm",
+   "tools": 104,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 3,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/freshsales",
+     2
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 6.5
+  },
+  {
+   "slug": "microsoft_advertising",
+   "name": "Microsoft Advertising",
+   "category": "ads & conversion",
+   "tools": 14,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 3,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/microsoft-advertising",
+     2
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 6.5
+  },
+  {
+   "slug": "ramp",
+   "name": "Ramp",
+   "category": "accounting",
+   "tools": 186,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 6.2
+  },
+  {
+   "slug": "kommo",
+   "name": "Kommo",
+   "category": "crm",
+   "tools": 62,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/kommo",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 6.1
+  },
+  {
+   "slug": "procore_preconstruction",
+   "name": "Procore Preconstruction",
+   "category": "project management",
+   "tools": 184,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 6.1
+  },
+  {
+   "slug": "unsplash",
+   "name": "Unsplash",
+   "category": "images & design",
+   "tools": 29,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 4,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/unsplash",
+     1
+    ],
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/unsplash-1991c875-5119-4f57-a3e4-0417e6b0d737",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 6.0
+  },
+  {
+   "slug": "dynatrace",
+   "name": "Dynatrace",
+   "category": "analytics",
+   "tools": 170,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 5.7
+  },
+  {
+   "slug": "soundcloud",
+   "name": "SoundCloud",
+   "category": "video & audio",
+   "tools": 52,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/soundcloud",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 5.7
+  },
+  {
+   "slug": "smokeball",
+   "name": "Smokeball",
+   "category": "project management",
+   "tools": 168,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 5.6
+  },
+  {
+   "slug": "datadog",
+   "name": "Datadog",
+   "category": "server monitoring",
+   "tools": 256,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY",
+    "BEARER_TOKEN"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 5.5
+  },
+  {
+   "slug": "google_chat",
+   "name": "Google Chat",
+   "category": "productivity",
+   "tools": 46,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-chat",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 5.5
+  },
+  {
+   "slug": "zelt",
+   "name": "Zelt",
+   "category": "human resources",
+   "tools": 163,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 5.4
+  },
+  {
+   "slug": "zoho_sign",
+   "name": "Zoho Sign",
+   "category": "signatures",
+   "tools": 43,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/zoho-sign",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 5.4
+  },
+  {
+   "slug": "affinity",
+   "name": "Affinity",
+   "category": "crm",
+   "tools": 130,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/affinity",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 5.3
+  },
+  {
+   "slug": "microsoft_intune",
+   "name": "Microsoft Intune",
+   "category": "it operations",
+   "tools": 250,
+   "triggers": 0,
+   "other_auth": [
+    "S2S_OAUTH2"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 5.3
+  },
+  {
+   "slug": "procore_company_admin",
+   "name": "Procore Company Admin",
+   "category": "project management",
+   "tools": 157,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 5.2
+  },
+  {
+   "slug": "mail_up",
+   "name": "MailUp",
+   "category": "email",
+   "tools": 151,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 5.0
+  },
+  {
+   "slug": "disqus",
+   "name": "Disqus",
+   "category": "social media accounts",
+   "tools": 148,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 4.9
+  },
+  {
+   "slug": "klaviyo",
+   "name": "Klaviyo",
+   "category": "marketing automation",
+   "tools": 233,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 4.8
+  },
+  {
+   "slug": "zoho_creator",
+   "name": "Zoho Creator",
+   "category": "app builder",
+   "tools": 25,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/zoho-creator",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 4.8
+  },
+  {
+   "slug": "follow_up_boss",
+   "name": "Follow Up Boss",
+   "category": "crm",
+   "tools": 112,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/follow-up-boss",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 4.7
+  },
+  {
+   "slug": "microsoft_viva_engage",
+   "name": "Microsoft Viva Engage",
+   "category": "team collaboration",
+   "tools": 19,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/microsoft-viva-engage",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 4.6
+  },
+  {
+   "slug": "contacts_plus",
+   "name": "Contacts+",
+   "category": "contact management",
+   "tools": 13,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/contacts",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 4.4
+  },
+  {
+   "slug": "alpaca",
+   "name": "Alpaca",
+   "category": "commerce",
+   "tools": 100,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/alpaca",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 4.3
+  },
+  {
+   "slug": "googleforms",
+   "name": "Googleforms",
+   "category": "productivity",
+   "tools": 10,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/google-forms",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 4.3
+  },
+  {
+   "slug": "zoho_sheet",
+   "name": "Zoho Sheet",
+   "category": "spreadsheets",
+   "tools": 127,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 4.2
+  },
+  {
+   "slug": "getresponse",
+   "name": "GetResponse",
+   "category": "marketing automation",
+   "tools": 213,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 4.1
+  },
+  {
+   "slug": "microsoft_purview",
+   "name": "Microsoft Purview",
+   "category": "security & identity tools",
+   "tools": 213,
+   "triggers": 0,
+   "other_auth": [
+    "S2S_OAUTH2"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 4.1
+  },
+  {
+   "slug": "clover",
+   "name": "Clover",
+   "category": "commerce",
+   "tools": 209,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 4.0
+  },
+  {
+   "slug": "anaplan",
+   "name": "Anaplan",
+   "category": "business intelligence",
+   "tools": 113,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 3.8
+  },
+  {
+   "slug": "aha",
+   "name": "Aha!",
+   "category": "product management",
+   "tools": 112,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 3.7
+  },
+  {
+   "slug": "livechat",
+   "name": "LiveChat",
+   "category": "customer support",
+   "tools": 111,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 3.7
+  },
+  {
+   "slug": "cloud_66",
+   "name": "Cloud 66",
+   "category": "it operations",
+   "tools": 102,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 3.4
+  },
+  {
+   "slug": "quire",
+   "name": "Quire",
+   "category": "project management",
+   "tools": 102,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 3.4
+  },
+  {
+   "slug": "clio_manage",
+   "name": "Clio Manage",
+   "category": "legal & public records",
+   "tools": 99,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 3.3
+  },
+  {
+   "slug": "meister_task",
+   "name": "MeisterTask",
+   "category": "project management",
+   "tools": 100,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 3.3
+  },
+  {
+   "slug": "sharepoint_graph",
+   "name": "SharePoint Graph",
+   "category": "documents",
+   "tools": 190,
+   "triggers": 0,
+   "other_auth": [
+    "S2S_OAUTH2"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 3.3
+  },
+  {
+   "slug": "frame_io_v4",
+   "name": "Frame.io V4",
+   "category": "video & audio",
+   "tools": 97,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 3.2
+  },
+  {
+   "slug": "x_mcp",
+   "name": "X MCP",
+   "category": "model context protocol",
+   "tools": 96,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 3.2
+  },
+  {
+   "slug": "brevo",
+   "name": "Brevo",
+   "category": "email newsletters",
+   "tools": 62,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/brevo",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 3.1
+  },
+  {
+   "slug": "lever",
+   "name": "Lever",
+   "category": "hr talent & recruitment",
+   "tools": 64,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/lever",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 3.1
+  },
+  {
+   "slug": "netsuite",
+   "name": "Netsuite",
+   "category": "accounting",
+   "tools": 86,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 2.9
+  },
+  {
+   "slug": "cleverreach",
+   "name": "CleverReach",
+   "category": "marketing automation",
+   "tools": 87,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 2.9
+  },
+  {
+   "slug": "twitter",
+   "name": "Twitter",
+   "category": "social media accounts",
+   "tools": 85,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 2.8
+  },
+  {
+   "slug": "digital_ocean",
+   "name": "DigitalOcean",
+   "category": "developer tools",
+   "tools": 55,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/digitalocean",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 2.8
+  },
+  {
+   "slug": "rillet",
+   "name": "Rillet",
+   "category": "accounting",
+   "tools": 174,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY",
+    "DCR_OAUTH"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 2.8
+  },
+  {
+   "slug": "servicenow",
+   "name": "ServiceNow",
+   "category": "it operations",
+   "tools": 172,
+   "triggers": 0,
+   "other_auth": [
+    "BASIC",
+    "S2S_OAUTH2"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 2.7
+  },
+  {
+   "slug": "ironclad",
+   "name": "Ironclad",
+   "category": "documents",
+   "tools": 80,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 2.7
+  },
+  {
+   "slug": "snyk",
+   "name": "Snyk",
+   "category": "security & identity tools",
+   "tools": 71,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 2.4
+  },
+  {
+   "slug": "borneo",
+   "name": "Borneo",
+   "category": "security & identity tools",
+   "tools": 153,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 2.1
+  },
+  {
+   "slug": "azure_blob_storage",
+   "name": "Azure Blob Storage",
+   "category": "file management & storage",
+   "tools": 57,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 1.9
+  },
+  {
+   "slug": "zoho_calendar",
+   "name": "Zoho Calendar",
+   "category": "calendar",
+   "tools": 57,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 1.9
+  },
+  {
+   "slug": "kintone_rest",
+   "name": "Kintone REST",
+   "category": "app builder",
+   "tools": 55,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 1.8
+  },
+  {
+   "slug": "product_hunt",
+   "name": "Product Hunt",
+   "category": "product management",
+   "tools": 24,
+   "triggers": 0,
+   "other_auth": [
+    "BEARER_TOKEN"
+   ],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/product-hunt",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 1.8
+  },
+  {
+   "slug": "adroll",
+   "name": "AdRoll",
+   "category": "marketing",
+   "tools": 51,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 1.7
+  },
+  {
+   "slug": "savvycal",
+   "name": "SavvyCal",
+   "category": "scheduling & booking",
+   "tools": 22,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/savvycal",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 1.7
+  },
+  {
+   "slug": "workday_adaptive_planning",
+   "name": "Workday Adaptive Planning",
+   "category": "accounting",
+   "tools": 50,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 1.7
+  },
+  {
+   "slug": "tally",
+   "name": "Tally",
+   "category": "forms & surveys",
+   "tools": 18,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/tally",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 1.6
+  },
+  {
+   "slug": "d2lbrightspace",
+   "name": "D2L Brightspace",
+   "category": "education",
+   "tools": 45,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 1.5
+  },
+  {
+   "slug": "zoom_chat",
+   "name": "Zoom Team Chat",
+   "category": "team chat",
+   "tools": 44,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 1.5
+  },
+  {
+   "slug": "vibe",
+   "name": "Vibe",
+   "category": "ads & conversion",
+   "tools": 13,
+   "triggers": 0,
+   "other_auth": [
+    "S2S_OAUTH2"
+   ],
+   "demand": 2,
+   "request_links": [
+    [
+     "https://request.composio.dev/boards/tool-requests/posts/vibe",
+     1
+    ]
+   ],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 1.4
+  },
+  {
+   "slug": "rd_station_marketing",
+   "name": "RD Station Marketing",
+   "category": "marketing automation",
+   "tools": 38,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 1.3
+  },
+  {
+   "slug": "microsoft_bookings",
+   "name": "Microsoft Bookings",
+   "category": "scheduling & booking",
+   "tools": 35,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 1.2
+  },
+  {
+   "slug": "aweber",
+   "name": "AWeber",
+   "category": "marketing automation",
+   "tools": 32,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 1.1
+  },
+  {
+   "slug": "judge_me",
+   "name": "Judge.me",
+   "category": "reviews",
+   "tools": 34,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 1.1
+  },
+  {
+   "slug": "epic_games",
+   "name": "Epic Games",
+   "category": "gaming",
+   "tools": 28,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.9
+  },
+  {
+   "slug": "go_to_training",
+   "name": "GoTo Training",
+   "category": "education",
+   "tools": 28,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.9
+  },
+  {
+   "slug": "sage_intacct",
+   "name": "Sage Intacct",
+   "category": "accounting",
+   "tools": 26,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.9
+  },
+  {
+   "slug": "wordpress_com",
+   "name": "WordPress.com",
+   "category": "content & files",
+   "tools": 26,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.9
+  },
+  {
+   "slug": "zoho_bookings",
+   "name": "Zoho Bookings",
+   "category": "scheduling & booking",
+   "tools": 27,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 0.9
+  },
+  {
+   "slug": "kick",
+   "name": "Kick",
+   "category": "social media accounts",
+   "tools": 25,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.8
+  },
+  {
+   "slug": "money_forward",
+   "name": "Money Forward",
+   "category": "accounting",
+   "tools": 23,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.8
+  },
+  {
+   "slug": "salesforce_service_cloud",
+   "name": "Salesforce Service Cloud",
+   "category": "crm",
+   "tools": 24,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.8
+  },
+  {
+   "slug": "neon",
+   "name": "Neon",
+   "category": "databases",
+   "tools": 110,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.7
+  },
+  {
+   "slug": "box_mcp",
+   "name": "Box MCP",
+   "category": "model context protocol",
+   "tools": 21,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.7
+  },
+  {
+   "slug": "rebrandly",
+   "name": "Rebrandly",
+   "category": "url shortener",
+   "tools": 22,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.7
+  },
+  {
+   "slug": "snowflake",
+   "name": "Snowflake",
+   "category": "databases",
+   "tools": 17,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.6
+  },
+  {
+   "slug": "printful",
+   "name": "Printful",
+   "category": "ecommerce",
+   "tools": 107,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 0.6
+  },
+  {
+   "slug": "zoominfo",
+   "name": "Zoominfo",
+   "category": "crm",
+   "tools": 16,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.5
+  },
+  {
+   "slug": "google_admin",
+   "name": "Google Admin",
+   "category": "security & identity tools",
+   "tools": 14,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.5
+  },
+  {
+   "slug": "highlevel_agency",
+   "name": "HighLevel Agency",
+   "category": "crm",
+   "tools": 16,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.5
+  },
+  {
+   "slug": "dribbble",
+   "name": "Dribbble",
+   "category": "images & design",
+   "tools": 12,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.4
+  },
+  {
+   "slug": "zoho_forms",
+   "name": "Zoho Forms",
+   "category": "forms & surveys",
+   "tools": 11,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": 0.4
+  },
+  {
+   "slug": "azure_monitor_activity_log",
+   "name": "Azure Monitor Activity Log",
+   "category": "it operations",
+   "tools": 2,
+   "triggers": 0,
+   "other_auth": [],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": 0.1
+  },
+  {
+   "slug": "microsoft_defender",
+   "name": "Microsoft Defender",
+   "category": "security & identity tools",
+   "tools": 89,
+   "triggers": 0,
+   "other_auth": [
+    "S2S_OAUTH2"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": -0.0
+  },
+  {
+   "slug": "brex",
+   "name": "Brex",
+   "category": "accounting",
+   "tools": 84,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -0.2
+  },
+  {
+   "slug": "bitly",
+   "name": "Bitly",
+   "category": "url shortener",
+   "tools": 85,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -0.2
+  },
+  {
+   "slug": "carta",
+   "name": "Carta",
+   "category": "accounting",
+   "tools": 83,
+   "triggers": 0,
+   "other_auth": [
+    "S2S_OAUTH2"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": -0.2
+  },
+  {
+   "slug": "microsoft_entra_id",
+   "name": "Microsoft Entra ID",
+   "category": "security & identity tools",
+   "tools": 77,
+   "triggers": 0,
+   "other_auth": [
+    "S2S_OAUTH2"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -0.4
+  },
+  {
+   "slug": "clockify",
+   "name": "Clockify",
+   "category": "time tracking software",
+   "tools": 76,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -0.5
+  },
+  {
+   "slug": "microsoft_copilot",
+   "name": "Microsoft 365 Copilot",
+   "category": "ai assistants",
+   "tools": 74,
+   "triggers": 0,
+   "other_auth": [
+    "S2S_OAUTH2"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": -0.5
+  },
+  {
+   "slug": "webflow",
+   "name": "Webflow",
+   "category": "website builders",
+   "tools": 61,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -1.0
+  },
+  {
+   "slug": "dropbox_sign",
+   "name": "Dropbox Sign",
+   "category": "signatures",
+   "tools": 56,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -1.1
+  },
+  {
+   "slug": "zettle",
+   "name": "PayPal Zettle",
+   "category": "commerce",
+   "tools": 55,
+   "triggers": 0,
+   "other_auth": [
+    "S2S_OAUTH2"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -1.2
+  },
+  {
+   "slug": "pinecone",
+   "name": "Pinecone",
+   "category": "artificial intelligence",
+   "tools": 48,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -1.4
+  },
+  {
+   "slug": "ahrefs",
+   "name": "Ahrefs",
+   "category": "seo & ai visibility",
+   "tools": 46,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": true,
+   "new_since_3nov": false,
+   "score": -1.5
+  },
+  {
+   "slug": "whop",
+   "name": "Whop",
+   "category": "ecommerce",
+   "tools": 46,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -1.5
+  },
+  {
+   "slug": "bamboohr",
+   "name": "BambooHR",
+   "category": "human resources",
+   "tools": 42,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -1.6
+  },
+  {
+   "slug": "workable",
+   "name": "Workable",
+   "category": "human resources",
+   "tools": 42,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -1.6
+  },
+  {
+   "slug": "tipalti",
+   "name": "Tipalti",
+   "category": "accounting",
+   "tools": 36,
+   "triggers": 0,
+   "other_auth": [
+    "S2S_OAUTH2"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": true,
+   "score": -1.8
+  },
+  {
+   "slug": "lodgify",
+   "name": "Lodgify",
+   "category": "scheduling & booking",
+   "tools": 30,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -2.0
+  },
+  {
+   "slug": "toneden",
+   "name": "Toneden",
+   "category": "social media marketing",
+   "tools": 26,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -2.1
+  },
+  {
+   "slug": "recruitee",
+   "name": "Recruitee",
+   "category": "hr talent & recruitment",
+   "tools": 27,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -2.1
+  },
+  {
+   "slug": "scheduleonce",
+   "name": "Scheduleonce",
+   "category": "scheduling & booking",
+   "tools": 27,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -2.1
+  },
+  {
+   "slug": "parma",
+   "name": "Parma",
+   "category": "crm",
+   "tools": 23,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -2.2
+  },
+  {
+   "slug": "survey_monkey",
+   "name": "SurveyMonkey",
+   "category": "forms & surveys",
+   "tools": 22,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -2.3
+  },
+  {
+   "slug": "dbt_cloud",
+   "name": "dbt Cloud",
+   "category": "developer tools",
+   "tools": 20,
+   "triggers": 0,
+   "other_auth": [
+    "BEARER_TOKEN"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -2.3
+  },
+  {
+   "slug": "storyblok",
+   "name": "Storyblok",
+   "category": "developer tools",
+   "tools": 10,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -2.7
+  },
+  {
+   "slug": "beeminder",
+   "name": "Beeminder",
+   "category": "task management",
+   "tools": 5,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -2.8
+  },
+  {
+   "slug": "matterport",
+   "name": "Matterport",
+   "category": "developer tools",
+   "tools": 6,
+   "triggers": 0,
+   "other_auth": [
+    "BASIC"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -2.8
+  },
+  {
+   "slug": "sendloop",
+   "name": "Sendloop",
+   "category": "email newsletters",
+   "tools": 5,
+   "triggers": 0,
+   "other_auth": [
+    "API_KEY"
+   ],
+   "demand": 0,
+   "request_links": [],
+   "instant": false,
+   "new_since_3nov": false,
+   "score": -2.8
+  }
+ ]
+}

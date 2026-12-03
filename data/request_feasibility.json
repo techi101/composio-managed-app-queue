@@ -1,0 +1,400 @@
+{
+  "generated": "2026-11-27",
+  "method": "Read-only web research via WebSearch/WebFetch (Firecrawl credits exhausted). Most claims come from search-result summaries of official doc pages; pages actually opened with WebFetch: docs.lovable.dev/integrations/lovable-api, composio.dev/toolkits/openai, composio.dev/toolkits/anthropic_administrator. Anything resting on a single third-party source is marked UNVERIFIED.",
+  "verdict_counts": {"Build now": 6, "Build with approval": 7, "Blocked": 8, "Already possible another way": 7},
+  "apps": [
+    {
+      "app": "CapCut",
+      "has_official_public_api": "no",
+      "api_docs_url": null,
+      "auth_type": "none",
+      "self_serve_or_approval": "n/a",
+      "limits": "No official editing/rendering API found. Community 'CapCutAPI' GitHub projects only write local draft files (not ByteDance-affiliated). CapCut's own site mentions a Seedance 2.5 video-generation API (a ByteDance model API, not a CapCut account API).",
+      "verdict": "Blocked",
+      "sources": [
+        {"url": "https://www.wireflow.ai/blog/capcut-api", "says": "No official CapCut API for editing/rendering; developers.capcut.com did not resolve (vendor source, competitor)."},
+        {"url": "https://github.com/tginart/CapCutAPI", "says": "Unofficial draft-file generator."},
+        {"url": "https://www.capcut.com/resource/seedance-2-5-api-latest-updates-and-capcut-workflows", "says": "Seedance 2.5 API mentioned for creators; generation model, not CapCut editor API."}
+      ],
+      "unverified_notes": "JSON2Video claims CapCut offers an 'AI API' (background removal, upscaling); no official CapCut page found confirming it. UNVERIFIED."
+    },
+    {
+      "app": "n8n",
+      "has_official_public_api": "yes",
+      "api_docs_url": "https://docs.n8n.io/connect/n8n-api",
+      "auth_type": "API key (X-N8N-API-KEY header), scoped keys",
+      "self_serve_or_approval": "Self-serve on n8n Cloud Starter/Pro/Enterprise and all self-hosted editions; not on the free trial",
+      "limits": "Per-instance API (base URL differs per user: cloud subdomain or self-host URL), so the toolkit needs a base-URL field. Rate limits and idempotency documented.",
+      "verdict": "Build now",
+      "sources": [
+        {"url": "https://docs.n8n.io/connect/n8n-api/authentication", "says": "API keys authenticate the public REST API; scopes restrict keys."},
+        {"url": "https://docs.n8n.io/api/", "says": "Public REST API available on paid cloud plans and self-hosted, not trial."}
+      ],
+      "unverified_notes": "Blog claim that all keys are admin-scope unless Enterprise: UNVERIFIED."
+    },
+    {
+      "app": "Plaud",
+      "has_official_public_api": "partner-only",
+      "api_docs_url": "https://docs.plaud.ai/api_guide/api_intro/overview",
+      "auth_type": "API key (from developer console) plus Partner API user tokens",
+      "self_serve_or_approval": "Approval: request via contact form at dev.plaud.ai, console access after review",
+      "limits": "Launched Oct 2025. APIs: auth, device binding, file upload, transcription, Partner API. Regions US/JP live, EU/SG coming. Pricing unpublished. An API to pull data from a personal Plaud account is reported as not yet available, which is what most toolkit requesters want.",
+      "verdict": "Build with approval",
+      "sources": [
+        {"url": "https://docs.plaud.ai/documentation/get_started/quickstart", "says": "Request access via dev.plaud.ai form; API key in App Settings after review; region table."},
+        {"url": "https://www.plaud.ai/pages/developer-platform", "says": "Official developer platform page."}
+      ],
+      "unverified_notes": "'No personal-account data API yet' comes from a search summary of Plaud docs; confirm on docs.plaud.ai."
+    },
+    {
+      "app": "Lovable",
+      "has_official_public_api": "official MCP server",
+      "api_docs_url": "https://docs.lovable.dev/integrations/lovable-mcp-server",
+      "auth_type": "OAuth2 (MCP: OAuth only); REST API: workspace API keys or OAuth clients",
+      "self_serve_or_approval": "MCP: all plans incl. Free (Enterprise needs AE enablement). REST API keys: Business/Enterprise, owner/admin role. OAuth clients with sensitive project/workspace scopes: Business/Enterprise; verification needed beyond sign-in/profile scopes.",
+      "limits": "MCP server is a research preview at mcp.lovable.dev; AI project creation/editing only via MCP. REST API covers projects, deployments, embed, workspace, analytics, security.",
+      "verdict": "Already possible another way",
+      "sources": [
+        {"url": "https://docs.lovable.dev/integrations/lovable-api", "says": "Opened: REST API, API keys require Business/Enterprise, OAuth clients registrable on all plans, sensitive scopes Business/Enterprise."},
+        {"url": "https://docs.lovable.dev/integrations/lovable-mcp-server", "says": "Official MCP at mcp.lovable.dev, OAuth-only, research preview."}
+      ],
+      "unverified_notes": "Could list as Provider MCP now; a native REST toolkit would need Composio to register a Lovable OAuth client (verification for sensitive scopes)."
+    },
+    {
+      "app": "Substack",
+      "has_official_public_api": "no",
+      "api_docs_url": "https://substack.com/api-tos",
+      "auth_type": "none (narrow application-gated profile API only)",
+      "self_serve_or_approval": "n/a for publishing; profile-lookup Developer API is application-gated",
+      "limits": "No publishing/subscriber API. Developer API Terms exist for a narrow public-profile lookup; docs link reported 404. Common integrations use undocumented /api/v1 JSON endpoints (unofficial, ToS risk).",
+      "verdict": "Blocked",
+      "sources": [
+        {"url": "https://substack.com/api-tos", "says": "Developer API Terms of Use covering public profile data."},
+        {"url": "https://apis.io/providers/substack/", "says": "April 2026 Developer API looks up profiles by LinkedIn handle, application-gated (third-party)."}
+      ],
+      "unverified_notes": "Claim of a read-only first-party Substack MCP endpoint (July 2026, bestseller pubs only) from smtpedia.com: single source, UNVERIFIED."
+    },
+    {
+      "app": "Etsy",
+      "has_official_public_api": "yes",
+      "api_docs_url": "https://developer.etsy.com/documentation",
+      "auth_type": "OAuth2 (authorization code + PKCE) plus app API key",
+      "self_serve_or_approval": "Approval: Personal App approval first, then Commercial Access review needed for a multi-seller app like Composio",
+      "limits": "Commercial Access reviewed against criteria; buyer_email field needs separate case-by-case approval. Community reports of rejections and slow reviews.",
+      "verdict": "Build with approval",
+      "sources": [
+        {"url": "https://developer.etsy.com/documentation/essentials/authentication", "says": "OAuth 2.0 auth for Open API v3."},
+        {"url": "https://developer.etsy.com/documentation", "says": "Commercial Access required for apps serving any seller; request after personal app approval."}
+      ],
+      "unverified_notes": "Review timelines (minutes to ~30 days) are third-party/anecdotal, UNVERIFIED."
+    },
+    {
+      "app": "Obsidian",
+      "has_official_public_api": "no",
+      "api_docs_url": null,
+      "auth_type": "none (community Local REST API plugin uses a local API key)",
+      "self_serve_or_approval": "n/a",
+      "limits": "Local-first app; no cloud API, and Obsidian Sync is end-to-end encrypted with no API. Community 'Local REST API' plugin runs on the user's own machine (localhost HTTPS), unreachable from a hosted platform without tunnelling.",
+      "verdict": "Blocked",
+      "sources": [
+        {"url": "https://forum.obsidian.md/t/is-there-are-rest-api-available/78627", "says": "Reply: Obsidian is local-first, no API; no API for Sync due to encryption (forum reply, not official doc)."},
+        {"url": "https://community.obsidian.md/plugins/obsidian-local-rest-api", "says": "Community plugin exposing vault over local authenticated REST."}
+      ],
+      "unverified_notes": "Alternative path: user stores vault in Git/Drive/Dropbox, which existing Composio toolkits already cover."
+    },
+    {
+      "app": "Claude (Anthropic API / claude.ai)",
+      "has_official_public_api": "yes",
+      "api_docs_url": "https://platform.claude.com/docs",
+      "auth_type": "API key (x-api-key); Admin API key for org management",
+      "self_serve_or_approval": "Self-serve API keys from the Claude Console; claude.ai chat data only via Compliance API (enterprise/org)",
+      "limits": "No consumer API to read/write personal claude.ai chats. Compliance API exposes claude.ai chats/messages for organizations. Composio already lists an 'Anthropic administrator' toolkit (API key; tools: Create Message, Get Model, List models) and an Anthropic provider adapter.",
+      "verdict": "Already possible another way",
+      "sources": [
+        {"url": "https://composio.dev/toolkits/anthropic_administrator", "says": "Opened: Composio toolkit, API-key auth, 3 tools listed (Create Message, Get Model, List models)."},
+        {"url": "https://platform.claude.com/docs/en/api/compliance/apps/chats.md", "says": "Compliance API endpoints for claude.ai chats."}
+      ],
+      "unverified_notes": "Requesters likely want claude.ai project/chat access; that is enterprise Compliance API only. Existing toolkit description vs tool list mismatch (description mentions member/workspace mgmt, only 3 message/model tools listed) is a gap worth noting."
+    },
+    {
+      "app": "Skool",
+      "has_official_public_api": "no",
+      "api_docs_url": null,
+      "auth_type": "per-group API key for Zapier only",
+      "self_serve_or_approval": "Zapier integration requires Skool Pro plan",
+      "limits": "No official REST API, OAuth, webhooks or SDK. Only a small Zapier trigger/action set (new paid member, answers; invite member, unlock course). Third-party 'Skool APIs' are reverse-engineered.",
+      "verdict": "Blocked",
+      "sources": [
+        {"url": "https://zapier.com/apps/skool/integrations/webhook", "says": "Official Skool integration path is Zapier."},
+        {"url": "https://jentic.com/apis/skool.com/skool", "says": "Notes Skool does not publish an official first-party public API."}
+      ],
+      "unverified_notes": "$99/mo Pro requirement from third-party guide, UNVERIFIED on skool.com."
+    },
+    {
+      "app": "Krisp",
+      "has_official_public_api": "partner-only",
+      "api_docs_url": "https://sdk-docs.krisp.ai",
+      "auth_type": "API key (SDK distribution / voice translation APIs)",
+      "self_serve_or_approval": "SDK licensing via sales",
+      "limits": "Krisp's developer offerings are audio SDKs (noise cancellation, accent conversion, voice translation), not an API for a user's meeting notes/transcripts, which is what a toolkit would need.",
+      "verdict": "Blocked",
+      "sources": [
+        {"url": "https://apis.io/providers/krisp/", "says": "SDK Distribution API at api.developers.krisp.ai, API key auth; Voice Translation API (third-party catalog)."},
+        {"url": "https://www.businesswire.com/news/home/20260218665738/en/", "says": "Feb 2026: Voice Translation SDK for Windows/macOS/Web."}
+      ],
+      "unverified_notes": "No meeting-notes API found in one search; absence not confirmed on krisp.ai. UNVERIFIED."
+    },
+    {
+      "app": "TradingView",
+      "has_official_public_api": "partner-only",
+      "api_docs_url": "https://www.tradingview.com/broker-api-docs/",
+      "auth_type": "Broker REST integration (server-to-server, IP-whitelisted sandbox); charting library via private GitHub after request",
+      "self_serve_or_approval": "Approval: brokers/data partners only",
+      "limits": "No end-user API for watchlists, alerts, ideas or Pine scripts. Broker API lets brokers plug into TradingView, the reverse of what a toolkit needs.",
+      "verdict": "Blocked",
+      "sources": [
+        {"url": "https://www.tradingview.com/broker-api-docs/", "says": "REST API for brokers to connect backends to TradingView; sandbox access via IP whitelist."},
+        {"url": "https://www.tradingview.com/free-charting-libraries/", "says": "Charting libraries gated by access request."}
+      ],
+      "unverified_notes": "Alerts can push to user webhooks (known TradingView feature), which a Composio trigger could receive without an API. Not checked this session."
+    },
+    {
+      "app": "Google Keep",
+      "has_official_public_api": "yes",
+      "api_docs_url": "https://developers.google.com/workspace/keep/api/guides",
+      "auth_type": "OAuth2 (Google), domain-wide delegation for admins",
+      "self_serve_or_approval": "Enterprise Workspace admin use; consumer Gmail accounts effectively not supported",
+      "limits": "Designed for enterprise admins/CASB: create, list, get, delete notes, attachments, permissions. No update-note endpoint listed. Sensitive Google scopes need OAuth verification.",
+      "verdict": "Build with approval",
+      "sources": [
+        {"url": "https://developers.google.com/workspace/keep/api/guides", "says": "Keep API is used in an enterprise environment to manage Keep content and resolve CASB issues."},
+        {"url": "https://developers.google.com/workspace/keep/release-notes", "says": "Sept 2021: available for enterprise administrators."}
+      ],
+      "unverified_notes": "Consumer-account exclusion inferred from docs wording, not an explicit statement."
+    },
+    {
+      "app": "Google Flow",
+      "has_official_public_api": "no",
+      "api_docs_url": "https://ai.google.dev/gemini-api/docs/video",
+      "auth_type": "API key (Gemini API) / Google Cloud OAuth (Vertex AI)",
+      "self_serve_or_approval": "Self-serve via Gemini API key",
+      "limits": "Flow itself (the filmmaking app) has no API. Its models (Veo 3.1, Gemini Omni Flash) are on the Gemini API; some Flow features (ingredients-to-video, first/last frame) announced as coming to the API.",
+      "verdict": "Already possible another way",
+      "sources": [
+        {"url": "https://ai.google.dev/gemini-api/docs/video", "says": "Gemini API offers Gemini Omni Flash and Veo for video generation."},
+        {"url": "https://blog.google/technology/ai/veo-updates-flow/", "says": "Veo 3.1 available via Gemini API; Flow features coming to Gemini API."}
+      ],
+      "unverified_notes": "Whether Composio's existing Gemini/Google toolkit exposes Veo video generation was not checked."
+    },
+    {
+      "app": "Meta Business Suite",
+      "has_official_public_api": "yes",
+      "api_docs_url": "https://developers.facebook.com/documentation/pages-api/overview",
+      "auth_type": "OAuth2 (Facebook Login / Instagram Login)",
+      "self_serve_or_approval": "Meta App Review for advanced permissions",
+      "limits": "Business Suite is a UI over Pages API, Instagram Graph API, Marketing API and Business Manager API. Composio already has Facebook and Instagram toolkits (managed OAuth).",
+      "verdict": "Already possible another way",
+      "sources": [
+        {"url": "https://composio.dev/toolkits/facebook", "says": "Composio Facebook toolkit, managed OAuth2."},
+        {"url": "https://developers.facebook.com/docs/instagram-platform/app-review", "says": "App Review needed if Advanced Access not auto-granted."}
+      ],
+      "unverified_notes": "Gap may be Business Manager / inbox (Messenger+IG DM) features; check existing toolkit coverage."
+    },
+    {
+      "app": "Medium",
+      "has_official_public_api": "no",
+      "api_docs_url": "https://github.com/Medium/medium-api-docs",
+      "auth_type": "integration token (legacy only)",
+      "self_serve_or_approval": "Not available: no new tokens or integrations",
+      "limits": "API archived/unsupported; Medium will not issue new integration tokens or allow new integrations (reported cutoff 1 Jan 2025). Make deprecated its Medium app.",
+      "verdict": "Blocked",
+      "sources": [
+        {"url": "https://help.medium.com/hc/en-us/articles/213480228-API-Importing", "says": "No new integration tokens or integrations; existing tokens keep working."},
+        {"url": "https://github.com/Medium/medium-api-docs", "says": "The Medium API is no longer supported."}
+      ],
+      "unverified_notes": "1 Jan 2025 cutoff date from StackOne docs (third-party)."
+    },
+    {
+      "app": "Proton Mail",
+      "has_official_public_api": "no",
+      "api_docs_url": "https://github.com/ProtonMail/proton-bridge",
+      "auth_type": "none public (Bridge exposes local IMAP/SMTP with a Bridge password)",
+      "self_serve_or_approval": "n/a",
+      "limits": "No public mail API. Official Proton Bridge is a desktop app giving IMAP/SMTP on localhost, not usable from a hosted platform. Third-party hydroxide talks to Proton's private API (unofficial).",
+      "verdict": "Blocked",
+      "sources": [
+        {"url": "https://proton.me/blog/bridge-open-source", "says": "Bridge is open-source; local layer between mail clients (IMAP/SMTP) and Proton's API."},
+        {"url": "https://github.com/emersion/hydroxide", "says": "Third-party bridge to Proton API (unofficial)."}
+      ],
+      "unverified_notes": "Bridge requiring a paid Proton plan is from prior knowledge, not checked this session. UNVERIFIED."
+    },
+    {
+      "app": "WooCommerce",
+      "has_official_public_api": "yes",
+      "api_docs_url": "https://developer.woocommerce.com/docs/apis/rest-api/",
+      "auth_type": "API key (consumer key + secret via HTTP Basic over HTTPS)",
+      "self_serve_or_approval": "Self-serve: store admin creates keys under Settings > Advanced > REST API",
+      "limits": "Per-store base URL (self-hosted WordPress), so toolkit needs a store-URL field; HTTPS required for Basic auth.",
+      "verdict": "Build now",
+      "sources": [
+        {"url": "https://developer.woocommerce.com/docs/apis/rest-api/authentication/", "says": "Basic Auth with consumer key/secret over HTTPS; query-string option."}
+      ],
+      "unverified_notes": "WooCommerce also has a /wc-auth key-generation approval flow that gives an OAuth-like UX (prior knowledge, not checked this session)."
+    },
+    {
+      "app": "ChatGPT (OpenAI)",
+      "has_official_public_api": "yes",
+      "api_docs_url": "https://platform.openai.com/docs",
+      "auth_type": "API key",
+      "self_serve_or_approval": "Self-serve API keys",
+      "limits": "No supported API for a user's ChatGPT conversations/workspace; only manual data export. Composio already has an OpenAI toolkit (API key; Create Chat Completion, Generate Image, List models, files).",
+      "verdict": "Already possible another way",
+      "sources": [
+        {"url": "https://composio.dev/toolkits/openai", "says": "Opened: Composio OpenAI toolkit, API key auth, tools incl. Create Chat Completion, Generate Image."},
+        {"url": "https://community.openai.com/t/feature-request-read-only-api-for-chatgpt-conversation-archiving-and-observability/1399113", "says": "Users requesting a ChatGPT conversation API; none supported."}
+      ],
+      "unverified_notes": "If requesters mean ChatGPT-app data (chats, projects, GPTs), that is Blocked."
+    },
+    {
+      "app": "Whoop",
+      "has_official_public_api": "yes",
+      "api_docs_url": "https://developer.whoop.com/api/",
+      "auth_type": "OAuth2 (authorization code); Partner API uses client credentials",
+      "self_serve_or_approval": "Self-serve via Developer Dashboard (up to 5 apps); developer must own a WHOOP membership/device",
+      "limits": "API v2 since July 2025; v1 webhooks retired Nov 2025. Exact redirect-URI match required.",
+      "verdict": "Build now",
+      "sources": [
+        {"url": "https://developer.whoop.com/docs/developing/oauth", "says": "OAuth 2.0 auth code flow; endpoints under api.prod.whoop.com/oauth/oauth2/."},
+        {"url": "https://developer.whoop.com/docs/developing/getting-started", "says": "Create app in Developer Dashboard; membership needed."}
+      ],
+      "unverified_notes": "Production rate-limit increases may need WHOOP review (not checked)."
+    },
+    {
+      "app": "Pennylane",
+      "has_official_public_api": "yes",
+      "api_docs_url": "https://pennylane.readme.io/docs",
+      "auth_type": "Personal/company API token (Bearer) or OAuth2 (partners, PKCE)",
+      "self_serve_or_approval": "Company/firm tokens self-serve in settings; OAuth app credentials issued by Pennylane Partnerships team",
+      "limits": "A multi-tenant Composio toolkit needs OAuth, so partnership approval. Rate limits per token. French accounting market.",
+      "verdict": "Build with approval",
+      "sources": [
+        {"url": "https://pennylane.readme.io/docs/generating-my-api-token", "says": "Create Company API token under Settings > Connectivity > Developers."},
+        {"url": "https://pennylane.readme.io/docs/oauth-20-walkthrough", "says": "OAuth 2.0 for integration partners; credentials from Partnerships team."}
+      ],
+      "unverified_notes": "Could ship today as an API-key (company token) toolkit; OAuth details partly from aggregators (apis.io, Nango). Scope list reportedly includes mcp:* scopes, suggesting a Pennylane MCP (UNVERIFIED)."
+    },
+    {
+      "app": "Zomato",
+      "has_official_public_api": "official MCP server",
+      "api_docs_url": "https://github.com/Zomato/mcp-server-manifest",
+      "auth_type": "OAuth2 (remote MCP at mcp-server.zomato.com/mcp)",
+      "self_serve_or_approval": "Consumer connection self-serve; commercial third-party integrations reportedly not allowed",
+      "limits": "Tools: restaurant search, cart/order, UPI QR payment. Listed as a Claude connector. Public restaurant API was shut down years ago (prior knowledge).",
+      "verdict": "Already possible another way",
+      "sources": [
+        {"url": "https://claude.com/connectors/zomato", "says": "Zomato connector in Claude's directory."},
+        {"url": "https://trak.in/stories/zomato-enables-food-ordering-via-chatgpt-using-mcp-server/", "says": "Nov 2025: Zomato released official MCP server on GitHub."},
+        {"url": "https://www.f22labs.com/blogs/zomato-mcp-server-guide-architecture-and-features/", "says": "Third-party apps not currently allowed to build commercial integrations on the Zomato MCP Server."}
+      ],
+      "unverified_notes": "Commercial-use restriction and 'testing purposes only' disclaimer come from third-party pages; check the GitHub manifest README before listing as a Provider MCP. Listing may need Zomato's permission."
+    },
+    {
+      "app": "Replit",
+      "has_official_public_api": "official MCP server",
+      "api_docs_url": "https://docs.replit.com/platforms/mcp-server",
+      "auth_type": "OAuth2 (remote MCP, Streamable HTTP at replit-mcp.com)",
+      "self_serve_or_approval": "Self-serve for Replit users",
+      "limits": "Beta; three tools (create app, update app, ask questions about app). No general public REST API found.",
+      "verdict": "Already possible another way",
+      "sources": [
+        {"url": "https://docs.replit.com/platforms/mcp-server", "says": "External MCP clients connect to replit-mcp.com, OAuth 2.0, three tools."},
+        {"url": "https://claude.com/marketplace/connectors/replit", "says": "Replit listed as Claude connector."}
+      ],
+      "unverified_notes": "Beta label seen in Japanese docs page only."
+    },
+    {
+      "app": "Indeed",
+      "has_official_public_api": "partner-only",
+      "api_docs_url": "https://docs.indeed.com/job-sync-api",
+      "auth_type": "OAuth2 client credentials (from Partner Console)",
+      "self_serve_or_approval": "Approval: ATS/job-board partners only; integration reviewed before launch",
+      "limits": "GraphQL Job Sync, Disposition Sync, Indeed Apply, Employer Data APIs. Partners must send complete job lists and handle screener/EEO questions. No job-seeker API; the old Publisher job-search API is gone (prior knowledge).",
+      "verdict": "Build with approval",
+      "sources": [
+        {"url": "https://docs.indeed.com/job-sync-api/job-sync-api-guide", "says": "Indeed creates an app for your integration when you become a partner."},
+        {"url": "https://docs.indeed.com/getstarted/partner-console", "says": "Credentials in Partner Console; Disposition Sync shares OAuth client."}
+      ],
+      "unverified_notes": "Indeed also ships an MCP connector for Claude (seen as an available connector in this environment's tool list); its scope (job search for seekers?) not researched. Could change verdict to 'Already possible'."
+    },
+    {
+      "app": "Zerodha (Kite Connect)",
+      "has_official_public_api": "yes",
+      "api_docs_url": "https://kite.trade/docs/connect/v3/",
+      "auth_type": "API key + secret per developer app; daily access token via Kite login redirect",
+      "self_serve_or_approval": "Self-serve (Zerodha account). Personal plan free (orders, GTT, portfolio, no market data); Connect ₹500/month per API key for live WebSocket + historical data",
+      "limits": "Each user typically needs their own Kite app/API key; access tokens expire daily, so agents need a daily re-login. Market data needs paid Connect plan. SEBI retail algo rules apply.",
+      "verdict": "Build now",
+      "sources": [
+        {"url": "https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/kite-connect-api-faqs", "says": "Personal (Free) or paid Connect ₹500/month per API key; free plan has no live/historical data."},
+        {"url": "https://kite.trade/forum/discussion/15015/revising-kite-connect-fees-from-2000-to-500-per-month", "says": "Connect price cut from ₹2000 to ₹500/month."}
+      ],
+      "unverified_notes": "api_docs_url is the standard Kite Connect v3 docs path from prior knowledge, not opened this session. Daily token expiry from prior knowledge. Developer Credits (Oct 2026) from support page summary only."
+    },
+    {
+      "app": "Garmin Connect",
+      "has_official_public_api": "partner-only",
+      "api_docs_url": "https://developer.garmin.com/gc-developer-program/overview",
+      "auth_type": "OAuth (Garmin Connect Developer Program)",
+      "self_serve_or_approval": "Approval: business developers only; Starter and Enterprise tiers; free once approved",
+      "limits": "Forum posts report Garmin has temporarily stopped reviewing new access requests during a program overhaul, no restart date. Starter tier: limited users, push-only, no history.",
+      "verdict": "Build with approval",
+      "sources": [
+        {"url": "https://developer.garmin.com/gc-developer-program/program-faq", "says": "Status confirmed within two business days (official), business use."},
+        {"url": "https://forums.garmin.com/apps-software/mobile-apps-web/f/garmin-connect-mobile-andriod/441607/garmin-connect-api-access-paused-for-months-what-are-startups-supposed-to-do", "says": "Community: API access paused for months."}
+      ],
+      "unverified_notes": "Pause is from forum/third-party (tryterra) posts; Garmin's official pages still show 'Request Now'. Effectively blocked until reviews resume."
+    },
+    {
+      "app": "Namecheap",
+      "has_official_public_api": "yes",
+      "api_docs_url": "https://www.namecheap.com/support/api/intro/",
+      "auth_type": "API key + username, plus whitelisted client IPv4",
+      "self_serve_or_approval": "Self-serve if eligible: 20+ domains, or $50+ balance, or $50+ spent in last 2 years; otherwise contact support. Sandbox unrestricted.",
+      "limits": "Requests must come from a whitelisted IPv4, so Composio needs static egress IPs users can whitelist. 50/min, 700/hour, 8000/day. Billing only from account balance.",
+      "verdict": "Build now",
+      "sources": [
+        {"url": "https://www.namecheap.com/support/knowledgebase/article.aspx/9739/63/api-faq/", "says": "Eligibility thresholds, IP whitelist required, rate limits."},
+        {"url": "https://namecheap.com/support/api/intro/", "says": "Official API documentation."}
+      ],
+      "unverified_notes": "Claim that enabling access takes a couple of days via support is from a vendor blog (QuotaGuard), UNVERIFIED."
+    },
+    {
+      "app": "Expensify",
+      "has_official_public_api": "yes",
+      "api_docs_url": "https://integrations.expensify.com/Integration-Server/doc/",
+      "auth_type": "API key pair (partnerUserID + partnerUserSecret)",
+      "self_serve_or_approval": "Self-serve at expensify.com/tools/integrations (workspace admin)",
+      "limits": "Job-based Integration Server (requestJobDescription JSON, export templates) rather than resource REST. Rate limit 5 requests per 10 seconds. Secret shown once.",
+      "verdict": "Build now",
+      "sources": [
+        {"url": "https://integrations.expensify.com/Integration-Server/doc/getting_started.html", "says": "Credentials object in requestJobDescription."},
+        {"url": "https://help.expensify.com/articles/expensify-classic/connections/Expensify-API", "says": "Generate credentials; never share secret; rate limit."}
+      ],
+      "unverified_notes": "Coverage for New Expensify vs Classic may differ; check before scoping actions."
+    },
+    {
+      "app": "OpenTable",
+      "has_official_public_api": "partner-only",
+      "api_docs_url": "https://dev.opentable.com",
+      "auth_type": "OAuth2 (Partner API)",
+      "self_serve_or_approval": "Approval: register as integration partner, review plus formal agreement",
+      "limits": "Affiliate tier: restaurant info and reservation links; Partner tier: bookings via OAuth, sandbox then production. Pricing and rate limits negotiated.",
+      "verdict": "Build with approval",
+      "sources": [
+        {"url": "https://docs.opentable.com/view/metadata/2sAXxTcWRy", "says": "Must register and secure approval as an integration partner."},
+        {"url": "https://dev.opentable.com/partner-portal/faqs", "says": "Partner portal FAQ."}
+      ],
+      "unverified_notes": "3-4 week review time from Elfsight/Supergood, UNVERIFIED."
+    }
+  ]
+}

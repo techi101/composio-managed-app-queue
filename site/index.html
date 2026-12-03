@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Managed App Queue</title>
+<meta name="description" content="Which Composio toolkits to give a managed OAuth app next, and which tool requests can be closed or merged today. Built from public data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --canvas:#f6f6f6; --surface:#fff; --ink:#0f0f0f; --ink-2:#55555c; --ink-3:#8b8b93;
+  --rule:#e2e2e2; --rule-2:#cfcfd4; --blue:#0007cd; --blue-soft:#eef0ff;
+  --green:#0b7a57; --green-soft:#e5f8f1; --amber:#8a5300; --amber-soft:#fff5e0; --red:#c42b2b; --red-soft:#fdeeee;
+  --sans:Geist,ui-sans-serif,system-ui,sans-serif; --mono:"Geist Mono",ui-monospace,Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font:14px/1.5 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--blue);text-underline-offset:2px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.top{background:var(--surface);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.glyph{width:20px;height:20px;background:var(--blue);display:grid;place-items:center}.glyph i{width:8px;height:8px;background:#fff}
+.top small{color:var(--ink-3);font-size:13px}
+.intro{padding:28px 0 8px}
+h1{font-size:26px;line-height:1.25;font-weight:600;letter-spacing:-.015em;margin:0;max-width:30ch}
+.intro p{color:var(--ink-2);margin:10px 0 0;max-width:72ch;font-size:15px}
+.tabs{display:flex;gap:4px;margin-top:24px;border-bottom:1px solid var(--rule);overflow-x:auto;scrollbar-width:none}
+.tab{border:0;background:none;padding:10px 14px;cursor:pointer;color:var(--ink-2);font-weight:500;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--blue)}
+.tab small{color:var(--ink-3);font-weight:400;margin-left:6px}
+.panel{padding:20px 0 0}
+.panel[hidden]{display:none}
+.lead{margin:0 0 16px;color:var(--ink-2);max-width:78ch}
+.lead b{color:var(--ink);font-weight:600}
+.box{background:var(--surface);border:1px solid var(--rule)}
+.logo{width:28px;height:28px;object-fit:contain;padding:3px;border:1px solid var(--rule);background:#fff;flex:none}
+.logo.sm{width:22px;height:22px;padding:2px}
+.mono{font-family:var(--mono);font-size:12.5px}
+.ava{width:28px;height:28px;flex:none;display:grid;place-items:center;background:var(--canvas);border:1px solid var(--rule);color:var(--ink-2);font-weight:600;font-size:12px}
+
+/* quick wins */
+.win{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 20px;border-top:1px solid var(--rule)}
+.win:first-child{border-top:0}
+.app{display:flex;align-items:center;gap:12px;min-width:0}
+.app b{font-weight:600;display:block}
+.app span{color:var(--ink-3);font-size:13px}
+.arrow{height:1px;background:var(--rule-2);position:relative}
+.arrow::after{content:"";position:absolute;right:0;top:-3px;border:3.5px solid transparent;border-left:6px solid var(--rule-2)}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.chip{font-family:var(--mono);font-size:11.5px;padding:1px 6px;background:var(--canvas);color:var(--ink-2);overflow-wrap:anywhere}
+.win>*,.app>div{min-width:0}
+.lead{overflow-wrap:anywhere}
+.chip.miss{background:var(--red-soft);color:var(--red)}
+.badge{font-size:12.5px;padding:3px 9px;white-space:nowrap;border:1px solid}
+.b-green{color:var(--green);background:var(--green-soft);border-color:#9fe3c9}
+.b-amber{color:var(--amber);background:var(--amber-soft);border-color:#f1d29a}
+.b-red{color:var(--red);background:var(--red-soft);border-color:#f0b4b4}
+.b-gray{color:var(--ink-2);background:var(--canvas);border-color:var(--rule-2)}
+.note{margin:14px 0 0;padding:12px 16px;border:1px dashed var(--rule-2);color:var(--ink-2);font-size:13.5px;max-width:78ch}
+
+/* queue table */
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.seg{display:inline-flex;border:1px solid var(--rule-2);background:var(--surface)}
+.seg button{border:0;background:none;padding:0 12px;height:32px;cursor:pointer;color:var(--ink-2);font-size:13px}
+.seg button+button{border-left:1px solid var(--rule-2)}
+.seg button[aria-pressed="true"]{background:var(--blue-soft);color:var(--blue)}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-weight:500;font-size:12.5px;color:var(--ink-3);padding:10px 16px;border-bottom:1px solid var(--rule);white-space:nowrap}
+td{padding:12px 16px;border-bottom:1px solid var(--rule);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.route{color:var(--ink-2);font-size:13px;max-width:380px}
+.rank{color:var(--ink-3);font-variant-numeric:tabular-nums;width:36px}
+
+/* board */
+.cols{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px;align-items:start}
+.facts{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 16px;color:var(--ink-2)}
+.facts b{color:var(--ink);font-weight:600}
+.req{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:12px 16px;border-top:1px solid var(--rule)}
+.req:first-child{border-top:0}
+.req .t{font-weight:500}
+.req .s{color:var(--ink-3);font-size:13px}
+.req .why{grid-column:2/-1;color:var(--ink-2);font-size:13px}
+h2{font-size:15px;font-weight:600;margin:0 0 10px}
+.limits{margin-top:40px;padding:20px 0;border-top:1px solid var(--rule);color:var(--ink-2)}
+.limits ul{margin:8px 0 0;padding-left:18px;max-width:80ch}
+.limits li{margin-bottom:6px}
+footer{padding:20px 0 48px;color:var(--ink-3);font-size:12.5px}
+
+@media(max-width:860px){
+  .cols{grid-template-columns:1fr}
+  .win{grid-template-columns:1fr;gap:10px}
+  .arrow{display:none}
+  .win .via{padding-left:40px}
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tr{display:grid !important;grid-template-columns:auto 1fr auto;gap:6px 10px;padding:12px 16px;border-bottom:1px solid var(--rule)}
+  td{padding:0;border:0}
+  td.route{grid-column:1/-1;max-width:none}
+  td.hide-sm{display:none}
+  .rank{width:auto}
+}
+@media(max-width:520px){h1{font-size:22px}.top small{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="brand"><span class="glyph"><i></i></span>Managed App Queue</div>
+<small>Independent analysis of Composio's public catalogue and request board, 27 Nov 2026</small></div></header>
+
+<main class="wrap">
+  <div class="intro">
+    <h1 id="h1">182 Composio toolkits still make customers bring their own OAuth app</h1>
+    <p>A work queue for the integrations team: which toolkits an existing managed app may already cover, which to get approved next, and which tool requests can be closed or merged today.</p>
+  </div>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div id="panels"></div>
+  <section class="limits" id="limits"></section>
+</main>
+<footer class="wrap">Built by Nitesh Kumar Yadav from docs.composio.dev/data/toolkits.json and request.composio.dev. Not affiliated with Composio. App logos from Composio's public logo service.</footer>
+
+<script>
+(() => {
+  "use strict";
+  const $ = (s) => document.querySelector(s);
+  function h(tag, attrs, ...kids) {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v == null || v === false) continue;
+      if (k === "class") el.className = v;
+      else if (k === "href") { if (/^https?:\/\//.test(v)) { el.href = v; el.target = "_blank"; el.rel = "noopener"; } }
+      else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+      else el.setAttribute(k, v);
+    }
+    for (const kid of kids.flat(3)) if (kid != null && kid !== false) el.append(kid instanceof Node ? kid : document.createTextNode(String(kid)));
+    return el;
+  }
+  const logo = (slug, cls) => h("img", { class: "logo " + (cls || ""), src: "https://logos.composio.dev/api/" + encodeURIComponent(slug), alt: "", loading: "lazy" });
+  const ava = (name) => h("span", { class: "ava", "aria-hidden": "true" }, String(name).trim().charAt(0).toUpperCase());
+  const fmt = (n) => Number(n).toLocaleString("en-US");
+  const pretty = (s) => String(s).replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+  const DIFF = { Easy: "b-green", Medium: "b-amber", Hard: "b-red" };
+  const VERD = { "Build now": "b-green", "Build with approval": "b-amber", "Blocked": "b-red", "Already possible another way": "b-gray" };
+
+  fetch("./data.json").then((r) => r.json()).then(render).catch((e) => document.body.prepend(h("p", { style: "color:#c42b2b;padding:20px" }, "Could not load data (" + e.message + ").")));
+
+  function render(d) {
+    const s = d.summary;
+    $("#h1").textContent = s.backlog + " Composio toolkits still make customers bring their own OAuth app";
+    const tabs = [
+      ["wins", "Quick wins", d.siblings.filter((x) => x.coverage === 1).length, wins],
+      ["queue", "Approval queue", s.backlog, queue],
+      ["board", "Request board", fmt(d.board_stats.open_posts), board],
+    ];
+    const bar = $("#tabs"), panels = $("#panels");
+    tabs.forEach(([id, label, n, fn], i) => {
+      const p = h("div", { class: "panel", role: "tabpanel", id: "p-" + id }); p.hidden = i > 0; p.append(fn(d));
+      const b = h("button", { class: "tab", role: "tab", "aria-selected": String(i === 0), onclick: () => {
+        bar.querySelectorAll(".tab").forEach((x) => x.setAttribute("aria-selected", "false"));
+        panels.querySelectorAll(".panel").forEach((x) => (x.hidden = true));
+        b.setAttribute("aria-selected", "true"); p.hidden = false;
+        try { history.replaceState(null, "", "#" + id); } catch (e) {} } }, label, h("small", {}, n));
+      bar.append(b); panels.append(p);
+    });
+    const start = bar.querySelectorAll(".tab")[tabs.findIndex((t) => t[0] === location.hash.slice(1))];
+    if (start) start.click();
+
+    $("#limits").append(h("h2", {}, "What this cannot tell you"), h("ul", {},
+      h("li", {}, "Scope matching uses each toolkit's default scopes from the public catalogue, not the scopes a managed app actually has approved."),
+      h("li", {}, "Whether two toolkits share one provider app is a hypothesis. It needs a two-minute check in the Composio dashboard."),
+      h("li", {}, "Request names are matched exactly after normalising, so demand is undercounted."),
+      h("li", {}, "Approval paths and API availability were researched from public docs with an AI assistant and spot-checked. Single unofficial sources are marked unverified in the data files.")));
+  }
+
+  function wins(d) {
+    const rows = d.siblings;
+    return h("div", {},
+      h("p", { class: "lead" }, h("b", {}, "Two bring-your-own toolkits ask only for scopes a managed toolkit from the same provider already requests."),
+        " If they share that provider app, giving them managed auth is a configuration change, not a new provider approval."),
+      h("div", { class: "box" }, rows.map((x) => h("div", { class: "win" },
+        h("div", { class: "app" }, logo(x.slug), h("div", {}, h("b", {}, x.name), h("span", {}, x.tools + " tools, customer brings own app"))),
+        h("div", { class: "arrow", "aria-hidden": "true" }),
+        h("div", { class: "app via" }, logo(x.best), h("div", {}, h("b", {}, pretty(x.best)), h("span", {}, x.missing.length ? "managed app asks for (red: not asked for)" : "managed app already asks for"),
+          h("div", { class: "chips" }, x.scopes.map((sc) => h("span", { class: "chip" + (x.missing.includes(sc) ? " miss" : "") }, sc.replace(/^https:\/\/www\.googleapis\.com\/auth\//, "")))))),
+        h("span", { class: "badge " + (x.coverage === 1 ? "b-green" : "b-amber") }, x.coverage === 1 ? "No new scopes" : Math.round(x.coverage * 100) + "% of scopes covered")))),
+      h("p", { class: "note" }, "Not tested: I can't see which provider app each managed toolkit uses without dashboard access. That check comes first."));
+  }
+
+  function queue(d) {
+    let f = "all";
+    const tbody = h("tbody");
+    const draw = () => {
+      tbody.replaceChildren(...d.queue.filter((q) => f === "all" || q.difficulty === f).map((q) => h("tr", {},
+        h("td", { class: "rank" }, d.queue.indexOf(q) + 1),
+        h("td", {}, h("div", { class: "app" }, logo(q.slug, "sm"), h("div", {}, h("b", {}, q.name), h("span", {}, pretty(q.category))))),
+        h("td", { class: "num hide-sm" }, q.tools),
+        h("td", { class: "num hide-sm" }, q.demand || "–"),
+        h("td", { class: "route" }, q.route ? [q.route.length > 140 ? q.route.slice(0, 137) + "..." : q.route, " ", q.route_url ? h("a", { href: q.route_url }, "Docs") : null] : h("span", { style: "color:var(--ink-3)" }, "Approval path not researched yet")),
+        h("td", {}, q.difficulty ? h("span", { class: "badge " + DIFF[q.difficulty] }, q.difficulty) : null))));
+    };
+    const seg = h("div", { class: "seg", role: "group", "aria-label": "Filter by approval difficulty" },
+      [["all", "All top 40"], ["Easy", "Easy"], ["Medium", "Medium"], ["Hard", "Hard"]].map(([k, l], i) =>
+        h("button", { "aria-pressed": String(i === 0), onclick: (e) => { f = k; e.currentTarget.parentNode.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", "false")); e.currentTarget.setAttribute("aria-pressed", "true"); draw(); } }, l)));
+    draw();
+    return h("div", {},
+      h("p", { class: "lead" }, h("b", {}, s(d) + " toolkits need the customer's own OAuth app, " + d.summary.backlog_no_fallback + " with no API-key alternative."),
+        " Ranked by tools, triggers and request-board votes. Since 3 Nov, " + d.summary.managed_added_since_3nov.length + " toolkits got a managed app while " + d.summary.new_user_oauth_since_3nov.length + " gained user OAuth, so the gap is growing. The weights are a starting judgment, not a rule."),
+      h("div", { class: "bar" }, seg),
+      h("div", { class: "box" }, h("table", {},
+        h("thead", {}, h("tr", {}, h("th", {}, "#"), h("th", {}, "Toolkit"), h("th", { class: "num" }, "Tools"), h("th", { class: "num" }, "Votes"), h("th", {}, "How to get provider approval"), h("th", {}, "Difficulty"))),
+        tbody)));
+  }
+  const s = (d) => d.summary.backlog;
+
+  function board(d) {
+    const st = d.board_stats;
+    const shippedTitles = new Set(d.shipped_open.map((x) => x.request.toLowerCase()));
+    return h("div", {},
+      h("p", { class: "lead" }, h("b", {}, fmt(st.untriaged) + " of " + fmt(st.open_posts) + " open requests have no status."),
+        " Demand for the same app is split across duplicate posts, and some open requests are for toolkits that already exist."),
+      h("div", { class: "cols" },
+        h("div", {}, h("h2", {}, "Most-voted apps, duplicates merged"),
+          h("div", { class: "box" }, d.board.map((c) => {
+            const shipped = shippedTitles.has(c.title.toLowerCase());
+            const v = shipped ? "Already in catalogue" : c.verdict;
+            return h("div", { class: "req" }, ava(c.title),
+              h("div", {}, h("div", { class: "t" }, c.url ? h("a", { href: c.url, style: "color:inherit;text-decoration:none" }, c.title) : c.title),
+                h("div", { class: "s" }, c.votes + (c.votes === 1 ? " vote" : " votes") + " across " + c.posts + " posts")),
+              v ? h("span", { class: "badge " + (shipped ? "b-green" : VERD[v] || "b-gray") }, v) : h("span", { class: "badge b-gray" }, "Not checked"));
+          }))),
+        h("div", {}, h("h2", {}, "Open requests for toolkits that already exist"),
+          h("div", { class: "box" }, d.shipped_open.map((x) => h("div", { class: "req" }, logo(x.slug, "sm"),
+            h("div", {}, h("div", { class: "t" }, x.toolkit), h("div", { class: "s" }, x.votes + (x.votes === 1 ? " vote" : " votes") + (x.tools ? ", toolkit has " + x.tools + " tools" : ", toolkit is listed"))),
+            x.url ? h("a", { href: x.url }, "Post") : null))),
+          h("p", { class: "note" }, "These can be marked shipped today. Of the 28 most-requested apps I checked, " + d.verdicts["Blocked"] + " have no official API, so they can be answered honestly instead of left open."))));
+  }
+})();
+</script>
+</body>
+</html>

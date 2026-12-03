@@ -1,0 +1,98 @@
+[
+ {
+  "request": "Threads (Meta) ",
+  "votes": 18,
+  "comments": 5,
+  "created": "2026-01-09",
+  "status": "Not set",
+  "url": "https://request.composio.dev/boards/tool-requests/posts/threads-meta",
+  "slug": "threads",
+  "toolkit": "Threads",
+  "tools": 24,
+  "auth": [
+   "OAUTH2"
+  ],
+  "managed": []
+ },
+ {
+  "request": "Google Business Profile (also called Google My Business)",
+  "votes": 1,
+  "comments": 0,
+  "created": "2026-10-04",
+  "status": "Not set",
+  "url": "https://request.composio.dev/boards/tool-requests/posts/google-business-profile-also-called-google-my-business",
+  "slug": "google_business_profile",
+  "toolkit": "Google Business Profile",
+  "tools": 56,
+  "auth": [
+   "OAUTH2"
+  ],
+  "managed": []
+ },
+ {
+  "request": "Amazon (Consumer Shopping Actions & MCP)",
+  "votes": 1,
+  "comments": 0,
+  "created": "2026-11-18",
+  "status": "Not set",
+  "url": "https://request.composio.dev/boards/tool-requests/posts/amazon-consumer-shopping-actions-mcp",
+  "slug": "amazon",
+  "toolkit": "Amazon",
+  "tools": 0,
+  "auth": [
+   "OAUTH2"
+  ],
+  "managed": [
+   "OAUTH2"
+  ]
+ },
+ {
+  "request": "Gmail ( read and write only)",
+  "votes": 1,
+  "comments": 0,
+  "created": "2026-11-12",
+  "status": "Not set",
+  "url": "https://request.composio.dev/boards/tool-requests/posts/gmail-read-and-write-only",
+  "slug": "gmail",
+  "toolkit": "Gmail",
+  "tools": 63,
+  "auth": [
+   "OAUTH2"
+  ],
+  "managed": [
+   "OAUTH2"
+  ]
+ },
+ {
+  "request": "please add infisical",
+  "votes": 1,
+  "comments": 0,
+  "created": "2026-09-27",
+  "status": "Not set",
+  "url": "https://request.composio.dev/boards/tool-requests/posts/please-add-infisical",
+  "slug": "infisical",
+  "toolkit": "Infisical",
+  "tools": 905,
+  "auth": [
+   "OAUTH2",
+   "BEARER_TOKEN"
+  ],
+  "managed": []
+ },
+ {
+  "request": "Azure DevOps (Self hosted)",
+  "votes": 1,
+  "comments": 0,
+  "created": "2026-08-28",
+  "status": "Not set",
+  "url": "https://request.composio.dev/boards/tool-requests/posts/azure-devops-self-hosted",
+  "slug": "azure_devops",
+  "toolkit": "Azure DevOps",
+  "tools": 795,
+  "auth": [
+   "BASIC",
+   "OAUTH2"
+  ],
+  "managed": []
+ }
+]

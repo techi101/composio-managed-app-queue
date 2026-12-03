@@ -1,0 +1,353 @@
+[
+  {
+    "slug": "google_business_profile",
+    "provider": "Google Business Profile APIs",
+    "route": "Self-serve Google Cloud project + OAuth consent screen, PLUS a separate GBP API access application (GBP API contact form, 'Application for Basic API Access')",
+    "route_url": "https://developers.google.com/my-business/content/prereqs",
+    "review_required": true,
+    "review_what": "GBP access application: applicant must manage a GBP verified and active 60+ days, have a website representing that business, and apply from an email that is owner/manager on the GBP. Separately, the OAuth app must be in production for external users (scope business.manage).",
+    "time_to_approval": "Not stated by Google ('A follow-up email will be sent to you after your request has been reviewed').",
+    "fees": "None stated.",
+    "limits_unapproved_vs_approved": "0 QPM = project not approved; 300 QPM = approved (official). Forum reports (Jul-Oct 2026) that business.manage shows as non-sensitive yet external non-test users get 403 access_denied with no verification path.",
+    "difficulty": "Hard",
+    "sources": [
+      {"url": "https://developers.google.com/my-business/content/prereqs", "says": "Access request form; 60+ day verified GBP, website, owner/manager email; 'If your quota is 0 QPM ... your project has not yet been approved'; 300 QPM when approved; no timeline."},
+      {"url": "https://developers.google.com/my-business/content/implement-oauth", "says": "business.manage is the current scope (search-result snippet only, page not fully read)."},
+      {"url": "https://discuss.google.dev/t/oauth-business-manage-shown-as-non-sensitive-in-auth-platform-but-backend-blocks-all-external-users-with-error-403-access-denied-no-submit-for-verification-path-exists/384175", "says": "Three developers (23 Jul, 17 Aug, 21 Oct 2026) report external users blocked with 403 despite non-sensitive label; no Google response."}
+    ],
+    "unverified_notes": "The 403-for-external-users problem is a community thread with no Google confirmation (UNVERIFIED). Sensitivity classification of business.manage not confirmed from Google's scope list."
+  },
+  {
+    "slug": "linkedin_ads",
+    "provider": "LinkedIn Marketing API (Advertising API)",
+    "route": "Developer Portal app tied to a LinkedIn Page -> apply for Advertising API under Products tab (access form) -> Development tier -> Standard tier via Developer Support ticket",
+    "route_url": "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access",
+    "review_required": true,
+    "review_what": "Initial Advertising API access form (use case checked against LinkedIn's restricted use cases). Standard tier upgrade needs a support ticket plus a video showing how the platform creates/edits/optimizes campaigns. 'LinkedIn reserves the right to review applications and select partners at its discretion.'",
+    "time_to_approval": "No fixed timeline published for Advertising API; restricted APIs 'evaluated on a case-by-case basis with no fixed timeline'.",
+    "fees": "None stated.",
+    "limits_unapproved_vs_approved": "Development tier: unlimited read of ad accounts the member administers, create only 1 test ad account, edit up to 5 ad accounts. Standard: unlimited create/edit. (Community Management dev tier: 500 calls/app/24h, 100/member/24h, no BATCH_GET.)",
+    "difficulty": "Hard",
+    "sources": [
+      {"url": "https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access", "says": "Tier table (dev: edit up to 5 ad accounts, 1 test ad account; standard via support ticket); LinkedIn discretion; page dated 14 Oct 2026."},
+      {"url": "https://learn.microsoft.com/en-us/linkedin/marketing/quick-start", "says": "Steps: create LinkedIn Page, create app, check restricted use cases, apply under Products, complete access form; Standard tier needs demo video."}
+    ],
+    "unverified_notes": ""
+  },
+  {
+    "slug": "buffer",
+    "provider": "Buffer (new GraphQL API, May 2026)",
+    "route": "Self-serve: Buffer Settings -> API -> register OAuth client (Authorization Code + PKCE)",
+    "route_url": "https://developers.buffer.com/guides/authentication.html",
+    "review_required": false,
+    "review_what": "No review or approval step documented for OAuth clients.",
+    "time_to_approval": "Immediate (self-serve) per docs.",
+    "fees": "None stated.",
+    "limits_unapproved_vs_approved": "No approved/unapproved split documented. Refresh tokens single-use (reuse revokes the grant). Rate limits on a separate page not read. Legacy REST API retires 1 Feb 2027; legacy app registration closed Oct 2019.",
+    "difficulty": "Easy",
+    "sources": [
+      {"url": "https://developers.buffer.com/guides/authentication.html", "says": "'Visit Settings -> API to register your app'; confidential and public (PKCE) clients; no review mentioned; not labelled beta."},
+      {"url": "https://buffer.com/resources/legacy-rest-api-retired/", "says": "Legacy REST API fully retired 1 Feb 2027 (search-result snippet only, not opened)."}
+    ],
+    "unverified_notes": "A third-party blog (zernio.com) claims third-party OAuth on the new API is not yet enabled; this conflicts with Buffer's own docs and the Buffer Commit contest terms (UNVERIFIED either way without a live test)."
+  },
+  {
+    "slug": "threads",
+    "provider": "Meta Threads API",
+    "route": "Meta App Dashboard app with 'Access the Threads API' use case -> App Review per permission (Advanced Access) -> Business Verification + Access Verification (Tech Provider) -> publish app",
+    "route_url": "https://developers.facebook.com/docs/threads/get-started",
+    "review_required": true,
+    "review_what": "App Review for each permission (threads_basic, threads_content_publish, threads_manage_replies, threads_read_replies, threads_manage_insights); Advanced Access; Business Verification of the company; Access Verification describing how the business uses other businesses' data.",
+    "time_to_approval": "Not stated on pages read.",
+    "fees": "None.",
+    "limits_unapproved_vs_approved": "Before review only Threads testers (invited via App roles) can authorize; without Advanced Access for threads_content_publish you can post only for your own account and testers. Post-approval limits: 250 API posts and 1,000 replies per profile per rolling 24h; calls = 4800 x impressions (min 10) per 24h.",
+    "difficulty": "Medium",
+    "sources": [
+      {"url": "https://developers.facebook.com/docs/threads/get-started", "says": "'each permission must first be approved through the App Review process, and your app must be published'; testers only before review."},
+      {"url": "https://developers.facebook.com/docs/threads/overview", "says": "250 posts / 1,000 replies per 24h; 4800 x impressions call formula."},
+      {"url": "https://developers.facebook.com/docs/development/release/access-verification/", "says": "Access verification for threads_basic/threads_content_publish Advanced Access; business verification prerequisite (search-result summary, page not fully read)."}
+    ],
+    "unverified_notes": "Rated Medium because Composio likely already holds Meta Business Verification for its Facebook/Instagram apps; would be Hard for a business not yet verified. Access-verification details are from search snippets of official Meta pages."
+  },
+  {
+    "slug": "lark",
+    "provider": "Lark / Feishu Open Platform",
+    "route": "Store app (商店应用) built by an ISV-qualified developer and listed in the Lark App Center; custom apps (自建应用) are per-enterprise",
+    "route_url": "https://open.larksuite.com/document/server-docs/getting-started/overview-of-app-scopes.md",
+    "review_required": true,
+    "review_what": "Two reviews: Lark Open Platform listing review, then tenant admin review at install. Advanced permissions rejected 'without necessary reason'. Only ISV-qualified users can create store apps (Feishu docs).",
+    "time_to_approval": "Not stated.",
+    "fees": "Not stated.",
+    "limits_unapproved_vs_approved": "Store-app permissions are not effective in the official version until the app is formally published (testing only in a test enterprise). Custom apps serve their own enterprise; Lark advises vendors not meeting store standards to serve customers via custom apps first.",
+    "difficulty": "Hard",
+    "sources": [
+      {"url": "https://open.larksuite.com/document/server-docs/getting-started/overview-of-app-scopes.md", "says": "Store apps need two reviews (Lark listing + tenant install); advanced permissions rejected without reason; custom app permissions reviewed by tenant admin."},
+      {"url": "https://open.larksuite.com/document/uMzNwEjLzcDMx4yM3ATM/ugzNwEjL4cDMx4CO3ATM.md", "says": "Store apps are built by ISVs and must pass official Lark review before listing; if store standards not met, serve customers via custom apps first."}
+    ],
+    "unverified_notes": "ISV qualification steps and whether a custom app can be installed cross-tenant were not found. 'Only ISV-qualified users can create store apps' comes from a Feishu doc seen only as a search snippet (UNVERIFIED)."
+  },
+  {
+    "slug": "azure_devops",
+    "provider": "Azure DevOps (Microsoft Entra ID OAuth)",
+    "route": "Legacy Azure DevOps OAuth app registration CLOSED (no new apps since April 2025, removal in 2026). New route: self-serve multi-tenant app registration in Microsoft Entra ID with delegated permissions on the Azure DevOps resource (499b84ac-1321-427f-aa17-267ca6975798)",
+    "route_url": "https://learn.microsoft.com/en-us/azure/devops/integrate/get-started/authentication/entra-oauth",
+    "review_required": false,
+    "review_what": "No Microsoft review of the app. Consent happens per customer tenant (user or admin consent, depending on each tenant's consent policy).",
+    "time_to_approval": "Immediate registration; per-customer admin consent may be needed.",
+    "fees": "None.",
+    "limits_unapproved_vs_approved": "Entra apps do not natively support Microsoft account (MSA/personal) users for Azure DevOps; legacy ADO OAuth remains the only MSA option until removal. Customer orgs can disable 'Third-party application access through OAuth', causing TF400813 401s.",
+    "difficulty": "Medium",
+    "sources": [
+      {"url": "https://learn.microsoft.com/en-us/azure/devops/integrate/get-started/authentication/azure-devops-oauth", "says": "'deprecated and scheduled for removal in 2026'; 'New app registrations are no longer accepted as of April 2025'; secrets expire every 60 days; page updated 3 Nov 2026."},
+      {"url": "https://learn.microsoft.com/en-us/azure/devops/integrate/get-started/authentication/entra-oauth", "says": "Use Entra OAuth for new apps; resource id 499b84ac-...; MSA users not natively supported, Microsoft working on it."}
+    ],
+    "unverified_notes": "Publisher verification / admin-consent friction for multi-tenant Entra apps is general Microsoft identity behaviour, not read on a page this session. Exact 2026 removal date for legacy ADO OAuth not given on the page."
+  },
+  {
+    "slug": "google_merchant",
+    "provider": "Google Merchant API",
+    "route": "Self-serve: register the Google Cloud project once with the developer's own primary Merchant Center account via accounts.developerRegistration.registerGcp; then OAuth 2.0 for third parties managing multiple merchants",
+    "route_url": "https://developers.google.com/merchant/api/guides/quickstart/direct-api-calls",
+    "review_required": true,
+    "review_what": "No Merchant-API-specific approval found; registerGcp needs a Merchant Center account with a verified website (test accounts ineligible); developer contact must accept invite within 14 days. Google OAuth app verification for the content scope applies to an external production app.",
+    "time_to_approval": "Registration immediate after invite acceptance; Google sensitive-scope verification 'can take up to 10 days' if the scope is sensitive.",
+    "fees": "None.",
+    "limits_unapproved_vs_approved": "Unverified Google OAuth apps: user cap and unverified-app/tester warning screen; testing-status apps get short refresh-token lifetime.",
+    "difficulty": "Medium",
+    "sources": [
+      {"url": "https://developers.google.com/merchant/api/guides/quickstart/direct-api-calls", "says": "registerGcp with developerEmail; register once, works with multiple merchant accounts when auth uses the registered project."},
+      {"url": "https://developers.google.com/merchant/api/reference/rest/accounts_v1/accounts.developerRegistration/registerGcp", "says": "Requires scope https://www.googleapis.com/auth/content; caller needs verified website; test accounts not eligible (search snippet)."},
+      {"url": "https://developers.google.com/merchant/api/guides/quickstart/faq", "says": "Third parties register their project with their own primary Merchant Center account, not each merchant's; OAuth 2.0 for agencies/third parties (search snippet)."},
+      {"url": "https://developers.google.com/identity/protocols/oauth2/production-readiness/sensitive-scope-verification", "says": "Sensitive scope verification up to 10 days; needs brand verification, justification, demo video; user cap for unverified apps."}
+    ],
+    "unverified_notes": "Whether https://www.googleapis.com/auth/content is classified sensitive was not confirmed from Google's scope list."
+  },
+  {
+    "slug": "rippling",
+    "provider": "Rippling",
+    "route": "Partner program: apply -> build in sandbox -> publish to Rippling App Shop (listing created as Draft in Partner Admin 'Managed Listings')",
+    "route_url": "https://www.rippling.com/developers",
+    "review_required": true,
+    "review_what": "Partner application (company, customers, integration goals) and App Shop approval; production client credentials issued after approval (per integration vendors). Only Rippling admins install App Shop apps.",
+    "time_to_approval": "Not stated.",
+    "fees": "Not stated.",
+    "limits_unapproved_vs_approved": "Before approval: sandbox only (per Apideck); no production credentials.",
+    "difficulty": "Hard",
+    "sources": [
+      {"url": "https://www.rippling.com/developers", "says": "Apply -> Build (docs, testing environments) -> Launch to App Shop; no fees or timelines given."},
+      {"url": "https://developers.apideck.com/connectors/rippling/docs/application_owner+oauth_credentials", "says": "App Shop access + Partner Admin login; listing starts in Draft; production credentials after approval (search snippet)."},
+      {"url": "https://help.merge.dev/en/articles/9265388-how-can-i-access-the-rippling-integration", "says": "Two stages: pre-vet then App Shop application worked through with a CSM (search snippet)."}
+    ],
+    "unverified_notes": "Approval mechanics come from third-party integrators (Apideck, Merge), not Rippling policy pages (UNVERIFIED)."
+  },
+  {
+    "slug": "shopify",
+    "provider": "Shopify public app (App Store, listed or unlisted)",
+    "route": "Partner/Dev Dashboard app with Public distribution + App Store listing and review; unlisted is only a visibility setting of a reviewed public app. Custom distribution = single store or one Plus org only.",
+    "route_url": "https://shopify.dev/docs/apps/launch/distribution",
+    "review_required": true,
+    "review_what": "Shopify App Approval team review against App Store requirements (applies to unlisted public apps too), protected customer data requirements where applicable, data sync obligations under API terms.",
+    "time_to_approval": "Not stated on pages read.",
+    "fees": "One-time App Store registration fee (amount $19 per forum, UNVERIFIED). Revenue share 0% on first USD 1M lifetime, 15% above.",
+    "limits_unapproved_vs_approved": "Unreviewed (draft) apps install only on development stores; custom distribution limited to one store / one Plus org and cannot use Shopify billing. Unpublished apps could not be created after 9 Dec 2019.",
+    "difficulty": "Medium",
+    "sources": [
+      {"url": "https://shopify.dev/docs/apps/launch/distribution", "says": "Public distribution requires approval and App Store registration with 'a one-time fee'; custom distribution needs no approval but is single-merchant; choice irreversible."},
+      {"url": "https://shopify.dev/docs/apps/launch/app-store-review", "says": "Submit to App Approval team; 0% rev share on first $1M then 15%."},
+      {"url": "https://help.shopify.com/en/partners/faq/unpublished-app-deprecation", "says": "Unpublished apps ended 9 Dec 2019; multi-org apps must be reviewed or sunset; unlisted is a visibility setting of a public app."},
+      {"url": "https://community.shopify.dev/t/does-shopify-charge-19-for-unlisted-app-review/7880", "says": "Forum: unlisted apps still reviewed and pay $19 fee."}
+    ],
+    "unverified_notes": "$19 fee amount and 'unlisted still needs review' confirmation from Shopify staff are forum-sourced (UNVERIFIED as to amount; requirement consistent with official FAQ)."
+  },
+  {
+    "slug": "zoho_*",
+    "provider": "Zoho API Console (one server-based client across Projects, WorkDrive, Cliq, Creator, Sheet, Bookings, etc.)",
+    "route": "Self-serve: api-console.zoho.com -> Server-based Application -> client id/secret; enable Multi-DC in Settings to serve users in other data centres",
+    "route_url": "https://www.zoho.com/accounts/protocol/oauth/web-server-applications.html",
+    "review_required": false,
+    "review_what": "No app review or verification documented.",
+    "time_to_approval": "Immediate.",
+    "fees": "None.",
+    "limits_unapproved_vs_approved": "No approved/unapproved split. Must enable multi-DC support and call the api_domain returned per user; user data is not shared between DCs. Access tokens ~1h.",
+    "difficulty": "Easy",
+    "sources": [
+      {"url": "https://www.zoho.com/accounts/protocol/oauth/web-server-applications.html", "says": "Server-based flow; 'This information is not shared between data centers'; enable multi DC support; no review mentioned."},
+      {"url": "https://www.zoho.com/developer/oauth/multi-dc-support.html", "says": "Client ID common across DCs, secret common or per-DC (search snippet)."}
+    ],
+    "unverified_notes": "Per-user refresh-token caps (often cited as 20 per user per client) not confirmed on the page read. Zoho 'ORG'-type instance-level clients are a separate per-org model."
+  },
+  {
+    "slug": "tiktok",
+    "provider": "TikTok for Developers (Login Kit / Content Posting API)",
+    "route": "Developer portal app -> App Review (grants scopes such as video.publish) -> separate Content Posting API audit to lift private-only restriction",
+    "route_url": "https://developers.tiktok.com/doc/content-posting-api-get-started",
+    "review_required": true,
+    "review_what": "App review of the app/website/use case for each product and scope; Content Posting audit against Content Sharing Guidelines before public posting.",
+    "time_to_approval": "Not confirmed. Third-party blog quotes 'several days to two weeks' for app review (UNVERIFIED).",
+    "fees": "None stated.",
+    "limits_unapproved_vs_approved": "Unaudited clients: SELF_ONLY (private) posts only, max 5 users posting per 24h, posting accounts must be private (else 403 unaudited_client_can_only_post_to_private_accounts).",
+    "difficulty": "Medium",
+    "sources": [
+      {"url": "https://developers.tiktok.com/doc/content-posting-api-reference-direct-post", "says": "'All content posted by unaudited clients will be restricted to private viewing mode' (search snippet)."},
+      {"url": "https://developers.tiktok.com/doc/content-sharing-guidelines", "says": "Unaudited clients SELF_ONLY; up to 5 users per 24h; accounts must be private (search snippet)."}
+    ],
+    "unverified_notes": "developers.tiktok.com returned HTTP 503 to direct fetch this session; all TikTok facts come from search snippets of official pages, not full reads."
+  },
+  {
+    "slug": "docusign",
+    "provider": "DocuSign (eSignature go-live)",
+    "route": "Developer account -> integration key in demo -> Go-Live review -> production; public multi-tenant integration requires joining the DocuSign Partner Program",
+    "route_url": "https://developers.docusign.com/platform/go-live/",
+    "review_required": true,
+    "review_what": "Go-live: OAuth 2.0, API resource limits, correct integration classification, account access to each API; eSignature criterion is 20 most recent API calls in demo without error (login/userinfo excluded, no polling one envelope within 15 min). Public integration: Partner Program membership; embedded integrations need ISV Embed partner licensing.",
+    "time_to_approval": "Some integrations promoted automatically; manual reviews 'typically completed within 24-48 hours'.",
+    "fees": "Requires a paid production account (ISV partners may get a free management account); partner program terms not stated.",
+    "limits_unapproved_vs_approved": "Demo environment only until go-live; one-time identity verification needed.",
+    "difficulty": "Hard",
+    "sources": [
+      {"url": "https://developers.docusign.com/platform/go-live/", "says": "'To launch a public integration, you must join the Docusign Partner Program'; manual review 24-48h; paid production account; ISV Embed licensing for embedded."},
+      {"url": "https://developers.docusign.com/docs/esign-rest-api/go-live/", "says": "Automatic promotion possible; Partner Program needed for public integration."},
+      {"url": "https://www.docusign.com/blog/the-trenches-go-live-failures", "says": "20 most recent calls must complete without error; login/getUserInfo don't count; polling pattern rejected (search snippet)."}
+    ],
+    "unverified_notes": "'20 consecutive' vs '20 most recent' wording differs between DocuSign blog and community answer."
+  },
+  {
+    "slug": "workday",
+    "provider": "Workday",
+    "route": "No public multi-tenant OAuth app. Each customer tenant admin enables OAuth 2.0 clients and runs 'Register API Client' (or Register API Client for Integrations) and hands client id/secret/token endpoint to the vendor. Partner route: Workday partner program / Built on Workday / Marketplace.",
+    "route_url": "https://www.workday.com/en-us/company/partners/partner-program-overview.html",
+    "review_required": true,
+    "review_what": "Per-tenant admin registration and functional-area scoping (optional IP restrictions); marketplace distribution needs Workday partner enrollment.",
+    "time_to_approval": "Not stated.",
+    "fees": "Partner fees in enrollment form, not public (2022 release says Extend partner fees eliminated).",
+    "limits_unapproved_vs_approved": "N/A: a vendor-held 'managed' app cannot work across tenants; credentials are tenant-scoped.",
+    "difficulty": "Hard",
+    "sources": [
+      {"url": "https://help.okta.com/oie/en-us/Content/topics/ai-agents/ai-agent-configure-workday.htm", "says": "Customer admin signs in to their tenant and runs Register API Client, then pastes credentials into the partner (search snippet)."},
+      {"url": "https://www.servicenow.com/docs/r/de-DE/it-asset-management/saas-license-management/integrate-with-workday-oauth.html", "says": "Same per-tenant client pattern for ServiceNow (search snippet)."},
+      {"url": "https://newsroom.workday.com/2024-06-05-Workday-Announces-Built-on-Workday-to-Help-Partners-Build,-Manage,-and-Distribute-Finance-and-HCM-Apps-to-Workday-Customers", "says": "Built on Workday partner program announced June 2024 (search snippet)."}
+    ],
+    "unverified_notes": "Workday developer docs are largely gated; per-tenant model inferred from vendor docs (Okta, ServiceNow) and Workday doc snippets."
+  },
+  {
+    "slug": "deel",
+    "provider": "Deel",
+    "route": "Developer Center OAuth2 app -> submit for App Store review from Organization settings -> Developer -> Apps",
+    "route_url": "https://developer.deel.com/api/partners/publishing-to-app-store",
+    "review_required": true,
+    "review_what": "Completeness check, technical review (OAuth end-to-end, token refresh, encrypted token storage, HTTPS, rate-limit respect, webhook signature checks, sandbox testing), listing/UX review; demo video, test account, privacy/ToS/data-usage disclosures.",
+    "time_to_approval": "Initial 1-2 business days + technical 3-5 + listing 2-3; 'typically 1-2 weeks total'.",
+    "fees": "None mentioned.",
+    "limits_unapproved_vs_approved": "While under review the app is accessible only to your own organization for internal testing; unlisted/unapproved apps cannot be marketed as Deel integrations.",
+    "difficulty": "Medium",
+    "sources": [
+      {"url": "https://developer.deel.com/api/partners/publishing-to-app-store", "says": "Stage timings, 1-2 weeks total, requirements list, internal-only access during review, marketing restriction."}
+    ],
+    "unverified_notes": "Whether an approved-but-unlisted app can be authorized by other orgs is not stated."
+  },
+  {
+    "slug": "snapchat",
+    "provider": "Snapchat Marketing API",
+    "route": "Self-serve: Snap Business Manager -> Business Details -> OAuth Apps (Organization Admin), scope snapchat-marketing-api",
+    "route_url": "https://developers.snap.com/api/marketing-api/Ads-API/authentication",
+    "review_required": false,
+    "review_what": "No approval or allowlisting documented for the Ads/Marketing API on the auth page; agree to Snap Developer Terms and Business Tools Terms. Public Profile API is allowlist-only (via Snap contact).",
+    "time_to_approval": "Immediate per docs.",
+    "fees": "None.",
+    "limits_unapproved_vs_approved": "No split documented; access tokens expire after 3600s; tokens carry the authorizing user's permissions.",
+    "difficulty": "Easy",
+    "sources": [
+      {"url": "https://developers.snap.com/api/marketing-api/Ads-API/authentication", "says": "OAuth apps set up in Business Details; Org Admin; client secret shown once; no approval step mentioned."},
+      {"url": "https://developers.snap.com/api/marketing-api/Public-Profile-API/GetStarted", "says": "'The Public Profile API is currently allowlist only' (search snippet)."},
+      {"url": "https://unified.to/blog/how_to_get_your_snapchat_ads_api_key", "says": "No approval needed: register OAuth app, request scopes, call endpoints (non-official)."}
+    ],
+    "unverified_notes": "'No approval needed' is stated explicitly only by a third-party blog (UNVERIFIED); Snap's 'Apply for API Access' help article was not read."
+  },
+  {
+    "slug": "freee",
+    "provider": "freee (Japanese accounting/HR) Public API",
+    "route": "freee Developers app creation; general availability to freee users via freee App Store listing",
+    "route_url": "https://support.freee.co.jp/hc/ja/articles/115000143186",
+    "review_required": true,
+    "review_what": "App Store listing requires prior application and review (事前申請・審査); security guidelines on the developer pages.",
+    "time_to_approval": "Not stated.",
+    "fees": "Not stated.",
+    "limits_unapproved_vs_approved": "Not documented in sources read; tokens can be scoped to one company (prompt=select_company).",
+    "difficulty": "Medium",
+    "sources": [
+      {"url": "https://support.freee.co.jp/hc/ja/articles/115000143186", "says": "Public API apps can be made generally available to freee users by App Store listing, which needs prior application and review (search snippet)."},
+      {"url": "https://www.issoh.co.jp/tech/details/19184/", "says": "prompt=select_company issues a token for one chosen office with company_id (non-official)."}
+    ],
+    "unverified_notes": "Whether an unlisted freee app can be authorized by other companies' users was not found; difficulty may be Easy if unlisted apps work for anyone."
+  },
+  {
+    "slug": "jobber",
+    "provider": "Jobber",
+    "route": "Developer Center app (Draft) -> Request Review in Manage Apps -> published to App Marketplace",
+    "route_url": "https://developer.getjobber.com/docs/publishing_your_app/app_review_process",
+    "review_required": true,
+    "review_what": "Pre-submission checklist, 2FA on developer account, app logo, test account for reviewers; Connect/Disconnect flow.",
+    "time_to_approval": "Not stated.",
+    "fees": "None stated.",
+    "limits_unapproved_vs_approved": "Draft apps may connect to up to 5 Jobber accounts; API access blocked if a Draft app connects to more than 5 paying accounts. Review lifts the cap.",
+    "difficulty": "Medium",
+    "sources": [
+      {"url": "https://developer.getjobber.com/docs/publishing_your_app/app_review_process", "says": "Draft limit 5 accounts; review to lift it or go public; 2FA + logo required (search snippet; direct fetch returned 403)."},
+      {"url": "https://developer.getjobber.com/docs/custom_integrations/", "says": "Internal apps can stay Draft if under 5 paying accounts (search snippet)."}
+    ],
+    "unverified_notes": "Direct fetch was blocked (403); facts from search snippets of official Jobber pages."
+  },
+  {
+    "slug": "bigcommerce",
+    "provider": "BigCommerce",
+    "route": "Developer Portal app -> Marketplace submission; Unlisted (direct install link) or Published",
+    "route_url": "https://docs.bigcommerce.com/api-docs/apps/guide/types",
+    "review_required": true,
+    "review_what": "Marketplace team reviews and tests apps against listing standards; unlisted apps go through the same review and require an approved partner who signed the partner agreement.",
+    "time_to_approval": "Not stated.",
+    "fees": "Partner agreement required; fees not stated.",
+    "limits_unapproved_vs_approved": "Draft apps install only on stores where the app owner's email is registered; Unlisted installable by any store with the direct link; Published by any store.",
+    "difficulty": "Hard",
+    "sources": [
+      {"url": "https://docs.bigcommerce.com/api-docs/apps/guide/types", "says": "Draft can't be installed on stores without your email; Unlisted = approved but not listed, direct link; unlisted needs same review and signed partner agreement."},
+      {"url": "https://docs.bigcommerce.com/developer/docs/integrations/apps/guide/approval-requirements", "says": "Marketplace team reviews all submissions (search snippet)."}
+    ],
+    "unverified_notes": "Rated Hard because a partner agreement is mandatory even for unlisted; review itself may be routine."
+  },
+  {
+    "slug": "procore_*",
+    "provider": "Procore App Marketplace",
+    "route": "Technology Partner application -> partnership agreement -> Developer Portal listing + production manifest review -> Marketplace",
+    "route_url": "https://procore.github.io/documentation/marketplace-requirements",
+    "review_required": true,
+    "review_what": "Partner application and agreement; technical review of production manifest; Marketplace listing review with demo video; no beta/trial apps.",
+    "time_to_approval": "Not stated.",
+    "fees": "Not stated.",
+    "limits_unapproved_vs_approved": "Custom integrations 'run exclusively within the client's account'; Marketplace apps installed by Company Admins. Non-partners reportedly can request production credentials per app but cannot distribute via Marketplace.",
+    "difficulty": "Hard",
+    "sources": [
+      {"url": "https://support.procore.com/faq/common-questions-apps-and-marketplace", "says": "Marketplace apps pass strict technical requirements, Company Admin installs; custom integrations run only within the client's account."},
+      {"url": "https://procore.github.io/documentation/marketplace-requirements", "says": "Partner Application then partnership agreement; listing review with demo video (search snippet; direct fetch 404)."}
+    ],
+    "unverified_notes": "procore.github.io pages returned 404 on direct fetch; partner steps from search snippets. Whether a non-listed app can be installed across companies by App ID is unresolved."
+  },
+  {
+    "slug": "strava",
+    "provider": "Strava API (context: Composio removed managed Strava app, Nov 2026)",
+    "route": "Self-serve app at strava.com/settings/api; Standard tier (Strava subscription required) up to 10 athletes self-upgrade; beyond that Developer Program review; Extended Access for larger apps",
+    "route_url": "https://www.strava.com/legal/api_policy",
+    "review_required": true,
+    "review_what": "Capacity review beyond 10 athletes (Developer Program form, screenshots, brand guidelines); but policy now bans the multi-tenant/AI-platform model outright.",
+    "time_to_approval": "No guarantee; Strava says applications rose 448% YTD and 'wait time has increased'.",
+    "fees": "Strava subscription required for Standard tier: new developers from 1 Jun 2026, existing from 30 Jun 2026; Extended Access exempt.",
+    "limits_unapproved_vs_approved": "New app: 1 athlete (Single Player Mode); self-upgrade to 10 athletes, 400 req/15 min and 4,000/day overall (200/2,000 read). Beyond 10 needs review.",
+    "difficulty": "Hard",
+    "sources": [
+      {"url": "https://www.strava.com/legal/api_policy", "says": "Effective 1 Jun 2026. 5.3 bans AI use incl. embedding generation and RAG, covering derived/anonymized data (Strava MCP exempt). 5.16 bans operating an 'abstraction layer, integration-platform-as-a-service' or intermediary re-exposing the API. 5.10 bans transfer to AI Application providers. 2.3 data shown only to that user."},
+      {"url": "https://communityhub.strava.com/insider-journal-9/an-update-to-our-developer-program-13428", "says": "1 Jun 2026: 'Apps routing Strava data through third-party intermediary platforms are no longer supported'; subscription for Standard tier; 10-athlete self-upgrade; official Strava MCP launched."},
+      {"url": "https://developers.strava.com/docs/rate-limits/", "says": "1 athlete start, 10 after upgrade, review beyond 10; rate limits."},
+      {"url": "https://www.strava.com/legal/api", "says": "API Agreement effective 1 Jun 2026; one API token per Developer Application; data only displayed to that user."}
+    ],
+    "unverified_notes": "Likely reason for Composio's removal is policy 5.16 (iPaaS ban) + 5.3 (AI/RAG ban) + intermediary notice; Composio's own reason not confirmed."
+  }
+]

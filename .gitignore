@@ -1,0 +1,13 @@
+CALL_PREP.md
+data/toolkits.json
+data/ashby_jobs.json
+data/*.html
+*.png
+!docs/screenshot.png
+site_old_27nov.html
+tools/build_page.py
+tools/__pycache__/
+.wrangler/
+*.env
+data/requests_open.json
+data/requests_done.json
